@@ -8,6 +8,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."; ROOT=$(pwd)
 say() { echo "[prepare-pack] $*"; }
 die() { echo "[prepare-pack] ERROR: $*" >&2; exit 1; }
+[ -z "${PACK_DIR:-}" ] && [ -e private/Paket-Komplit-OpikPun-AI-v2.6.4.zip ] && PACK_DIR=private/Paket-Komplit-OpikPun-AI-v2.6.4.zip
+[ -z "${PACK_OVERLAY:-}" ] && [ -e private/affiliate-private-overlay.tgz ] && PACK_OVERLAY=private/affiliate-private-overlay.tgz
 [ -n "${PACK_DIR:-}" ] || die "PACK_DIR is not set. The paid recipe pack is not in this repo: export PACK_DIR=<your unzipped pack folder or .zip> (docs/SETUP-AGENT.md step 5)."
 [ -e "$PACK_DIR" ] || die "PACK_DIR=$PACK_DIR does not exist."
 PY=python3; [ -x .venv/bin/python ] && PY=.venv/bin/python

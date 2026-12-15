@@ -1,19 +1,21 @@
 # Panduan setup di agent lain / Linux box baru (Bahasa Indonesia)
 
-Tujuan: dari box kosong sampai pipeline siap jalan dalam ~10-15 menit (tanpa biaya sampai langkah 9). Repo ini **tidak** berisi paket resep OpikPun
-(berbayar, lisensi pribadi), kunci API, foto produk, maupun gambar karakter. Semua itu kamu bawa sendiri lewat langkah 5.
+Tujuan: dari box kosong sampai pipeline siap jalan dalam ~10-15 menit (tanpa biaya sampai langkah 9).
+Repo ini **PRIVAT** dan sudah berisi paket OpikPun + private overlay di folder `private/`, jadi setup bisa end-to-end.
+Repo **tidak** berisi kunci API maupun foto produk. **Jangan pernah** ubah repo ini jadi public atau fork ke publik (lisensi paket = pemakaian pribadi).
 
 ## Yang perlu disiapkan dulu
 1. Akun vast.ai dengan saldo (mulai ~US$10) + **API key**.
 2. Akun ElevenLabs + **API key**.
-3. Salinan **Paket Komplit OpikPun AI v2.6.4** milikmu (folder hasil unzip atau .zip).
-4. **Private overlay** `affiliate-private-overlay.tgz` (dibuat dari box lama, lihat `docs/PACK-OVERLAY.md`). Jangan diunggah ke tempat publik.
+3. **GitHub token** (classic, scope `repo`, read cukup) sebagai env secret `GITHUB_TOKEN`, karena repo privat.
+4. (Sudah ada di repo: paket OpikPun + overlay di `private/`.)
 5. Foto produk bersih (produk saja, latar polos) untuk produk yang mau dipromosikan.
 
 ## Langkah-langkah
 **1. Clone**
 ~~~bash
-git clone https://github.com/ifanshori/workflow-video.git
+# repo privat: token lewat credential helper sekali pakai (token tidak tersimpan di .git/config)
+git -c credential.helper='!f(){ echo username=x-access-token; echo "password=$GITHUB_TOKEN"; }; f' clone https://github.com/ifanshori/workflow-video.git
 cd workflow-video
 ~~~
 **2. Install dependensi** (idempotent, aman diulang; butuh root/sudo untuk apt)
@@ -31,8 +33,8 @@ Nama variabel: `VAST_API_KEY` dan `ELEVENLABS_API_KEY` (lihat `.env.example` han
 ~~~
 **5. Pasang paket pribadimu (PACK_DIR) + overlay**
 ~~~bash
-export PACK_DIR=/jalur/ke/Paket-Komplit-OpikPun-AI-v2.6.4        # folder atau .zip
-export PACK_OVERLAY=/jalur/ke/affiliate-private-overlay.tgz       # prompt template, patch, gambar library
+# otomatis pakai private/Paket-Komplit-OpikPun-AI-v2.6.4.zip + private/affiliate-private-overlay.tgz
+# (PACK_DIR / PACK_OVERLAY hanya perlu di-set kalau mau pakai salinan lain)
 bash scripts/prepare-pack.sh
 python3 .pack/ugc/alat/vast.py kunci-ssh
 ~~~
@@ -61,14 +63,13 @@ Tambahkan label AI dan atribusi di caption/pengaturan platform secara manual: vi
 
 ## Prompt siap tempel untuk agent lain (Grok Bot, dll.)
 ~~~text
-Tolong setup pipeline video affiliate dari repo https://github.com/ifanshori/workflow-video (publik) di box ini. Ikuti docs/SETUP-AGENT.md persis.
+Tolong setup pipeline video affiliate dari repo https://github.com/ifanshori/workflow-video (PRIVAT, clone pakai env secret GITHUB_TOKEN) di box ini. Ikuti docs/SETUP-AGENT.md persis.
 Aturan keras:
-- JANGAN pernah menampilkan, menulis ke berkas/log/repo, atau menanyakan isi VAST_API_KEY dan ELEVENLABS_API_KEY. Pakai hanya lewat env secret.
+- JANGAN pernah menampilkan, menulis ke berkas/log/repo, atau menanyakan isi VAST_API_KEY, ELEVENLABS_API_KEY dan GITHUB_TOKEN. Pakai hanya lewat env secret.
 - JANGAN sewa GPU vast.ai, JANGAN panggil ElevenLabs, JANGAN buat video sebelum aku bilang "oke jalan" untuk langkah itu (langkah 8 ke atas berbayar).
-- JANGAN push apa pun ke GitHub dan jangan menyalin paket OpikPun / private overlay ke tempat publik.
-Kerjakan langkah 1-7: clone, bash scripts/bootstrap.sh, buat SSH key kalau belum ada, minta aku menyimpan kedua API key sebagai env secret
-(kamu cuma cek bin/doctor.sh bahwa keduanya "set"), export PACK_DIR dan PACK_OVERLAY ke jalur yang kuberikan (minta jalurnya ke aku kalau belum ada),
-bash scripts/prepare-pack.sh, python3 .pack/ugc/alat/vast.py kunci-ssh, bin/doctor.sh, lalu bin/batch.sh batch/example.yaml --pods 1 --dry.
+- JANGAN push apa pun ke GitHub dan jangan menyalin isi private/ ke tempat publik, jangan ubah repo jadi public.
+Kerjakan langkah 1-7: clone, bash scripts/bootstrap.sh, buat SSH key kalau belum ada, minta aku menyimpan VAST_API_KEY, ELEVENLABS_API_KEY dan GITHUB_TOKEN sebagai env secret
+(kamu cuma cek bin/doctor.sh bahwa ketiganya "set"), bash scripts/prepare-pack.sh, python3 .pack/ugc/alat/vast.py kunci-ssh, bin/doctor.sh, lalu bin/batch.sh batch/example.yaml --pods 1 --dry.
 Laporkan hasil doctor + dry run (tanpa nilai secret), dan tanya aku sebelum langkah berbayar.
 ~~~
 
