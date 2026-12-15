@@ -1,0 +1,194 @@
+{
+ "_note": "Script angle templates. {name} {price_spoken} {price_text} {f.<feature>} are filled from product.json. One line = one 158-frame shot, spoken 3-5.5 s. 'say' is what TTS reads (numbers spelled out), 'sub' is the subtitle (| splits it into two subtitle parts). Hook patterns from ugc.live/id/hook-tiktok-affiliate: masalah, hasil dulu, perbandingan, larangan, rasa penasaran. Never claim the character bought/owns it.",
+ "kuliah": {
+  "location": "kamar-kos-pagi",
+  "outfit": "kemeja-garis",
+  "hook": "rasa penasaran",
+  "lines": [
+   {
+    "say": "Tas sekecil ini buat kuliah? Eh, ternyata muatnya banyak banget.",
+    "sub": "Tas sekecil ini buat kuliah?|Eh, ternyata muatnya banyak banget",
+    "action": "hold_up"
+   },
+   {
+    "say": "Buka resleting utamanya, buku catatan sama pouch masuk semua.",
+    "sub": "Buka resleting utamanya,|buku catatan sama pouch masuk semua",
+    "action": "open_main"
+   },
+   {
+    "say": "Kantong depannya ada slot-slot kecil, pulpen sama kartu jadi rapi.",
+    "sub": "Kantong depannya ada slot-slot kecil,|pulpen sama kartu jadi rapi",
+    "action": "front_pocket"
+   },
+   {
+    "say": "Bahannya {f.material}, jadi nggak berat di punggung.",
+    "sub": "Bahannya {f.material},|jadi nggak berat di punggung",
+    "action": "worn_back"
+   },
+   {
+    "say": "Talinya empuk, bisa diatur, ada pegangan atas juga buat ditenteng.",
+    "sub": "Talinya empuk, bisa diatur,|ada pegangan atas buat ditenteng",
+    "action": "worn_back_straps"
+   },
+   {
+    "say": "Cuma {price_spoken}, cek keranjang kuning ya!",
+    "sub": "Cuma {price_text},|cek keranjang kuning ya!",
+    "action": "cta_point"
+   }
+  ]
+ },
+ "kerja": {
+  "location": "kantor-pagi",
+  "outfit": "blus-krem-kantor",
+  "hook": "larangan",
+  "lines": [
+   {
+    "say": "Jangan bawa tote bag gede ke kantor kalau isinya cuma dikit.",
+    "sub": "Jangan bawa tote bag gede ke kantor|kalau isinya cuma dikit",
+    "action": "knowing_hold"
+   },
+   {
+    "say": "Aku pakai mini backpack ini, {f.compartments}, semua ada tempatnya.",
+    "sub": "Aku pakai mini backpack ini,|{f.compartments}, semua ada tempatnya",
+    "action": "open_main"
+   },
+   {
+    "say": "Kantong depan buat barang kecil, ada slot organizer, gampang nyarinya.",
+    "sub": "Kantong depan buat barang kecil,|ada slot organizer, gampang nyarinya",
+    "action": "front_pocket"
+   },
+   {
+    "say": "Talinya empuk dan bisa diatur, enak buat naik KRL.",
+    "sub": "Talinya empuk dan bisa diatur,|enak buat naik KRL",
+    "action": "worn_back_straps"
+   },
+   {
+    "say": "Mau ditenteng juga bisa, ada pegangan di atasnya.",
+    "sub": "Mau ditenteng juga bisa,|ada pegangan di atasnya",
+    "action": "handle_lift"
+   },
+   {
+    "say": "Harganya {price_spoken}, cek keranjang kuning ya!",
+    "sub": "Harganya {price_text},|cek keranjang kuning ya!",
+    "action": "cta_point"
+   }
+  ]
+ },
+ "ootd": {
+  "location": "teras-kafe-siang",
+  "outfit": "kardigan-sage",
+  "hook": "hasil dulu",
+  "lines": [
+   {
+    "say": "Outfit hari ini, dan bintangnya tas abu-abu kecil ini.",
+    "sub": "Outfit hari ini,|dan bintangnya tas abu-abu kecil ini",
+    "action": "worn_back"
+   },
+   {
+    "say": "Warnanya {f.colour}, gampang dipaduin sama outfit apa aja.",
+    "sub": "Warnanya {f.colour},|gampang dipaduin sama outfit apa aja",
+    "action": "outfit_hip"
+   },
+   {
+    "say": "Teksturnya nylon kerut, jadi keliatan santai tapi tetep rapi.",
+    "sub": "Teksturnya nylon kerut,|jadi keliatan santai tapi tetep rapi",
+    "action": "texture_touch"
+   },
+   {
+    "say": "Kecil gini, tapi dalamnya muat pouch makeup sama dompet.",
+    "sub": "Kecil gini, tapi dalamnya|muat pouch makeup sama dompet",
+    "action": "open_main",
+    "props": {
+     "inside": "a small makeup pouch and a wallet"
+    }
+   },
+   {
+    "say": "Talinya bisa diatur, jadi pas dipakai di dua pundak.",
+    "sub": "Talinya bisa diatur,|jadi pas dipakai di dua pundak",
+    "action": "worn_back_straps"
+   },
+   {
+    "say": "Cuma {price_spoken}, cek keranjang kuning ya!",
+    "sub": "Cuma {price_text},|cek keranjang kuning ya!",
+    "action": "cta_point"
+   }
+  ]
+ },
+ "isi_tas": {
+  "location": "kamar-sore",
+  "outfit": "kaos-lilac",
+  "hook": "rasa penasaran",
+  "lines": [
+   {
+    "say": "Penasaran nggak, isi tas mini aku tuh apa aja?",
+    "sub": "Penasaran nggak,|isi tas mini aku tuh apa aja?",
+    "action": "curious_hold"
+   },
+   {
+    "say": "Kompartemen utama: buku catatan, sama dua pouch.",
+    "sub": "Kompartemen utama:|buku catatan, sama dua pouch",
+    "action": "pull_item"
+   },
+   {
+    "say": "Kantong depan ada slot organizer, isinya pulpen, kartu, sama lip balm.",
+    "sub": "Kantong depan ada slot organizer,|isinya pulpen, kartu, sama lip balm",
+    "action": "front_pocket",
+    "props": {
+     "slots": "a pen, a card and a lip balm"
+    }
+   },
+   {
+    "say": "Semuanya masuk, tapi tasnya tetep enteng dibawa.",
+    "sub": "Semuanya masuk,|tapi tasnya tetep enteng dibawa",
+    "action": "handle_lift"
+   },
+   {
+    "say": "Resletingnya dua, jadi barang penting nggak campur aduk.",
+    "sub": "Resletingnya dua, jadi barang penting|nggak campur aduk",
+    "action": "zips_tap"
+   },
+   {
+    "say": "Harganya {price_spoken} aja. Cek keranjang kuning ya!",
+    "sub": "Harganya {price_text} aja.|Cek keranjang kuning ya!",
+    "action": "cta_point"
+   }
+  ]
+ },
+ "value": {
+  "location": "ruang-tamu-siang",
+  "outfit": "kaos-hitam-jeans",
+  "hook": "perbandingan",
+  "lines": [
+   {
+    "say": "Tas cakep nggak harus mahal, ini cuma {price_spoken}.",
+    "sub": "Tas cakep nggak harus mahal,|ini cuma {price_text}",
+    "action": "hold_up"
+   },
+   {
+    "say": "Dapetnya {f.compartments}, plus {f.front_pocket}.",
+    "sub": "Dapetnya {f.compartments},|plus {f.front_pocket}",
+    "action": "zips_tap"
+   },
+   {
+    "say": "Talinya empuk, bisa diatur, ada pegangan atas buat ditenteng.",
+    "sub": "Talinya empuk, bisa diatur,|ada pegangan atas buat ditenteng",
+    "action": "straps_show"
+   },
+   {
+    "say": "Bahannya {f.material}, buat kuliah atau kerja masuk.",
+    "sub": "Bahannya {f.material},|buat kuliah atau kerja masuk",
+    "action": "worn_back"
+   },
+   {
+    "say": "Muat buku catatan sama pouch, buat harian udah cukup banget.",
+    "sub": "Muat buku catatan sama pouch,|buat harian udah cukup banget",
+    "action": "open_main"
+   },
+   {
+    "say": "Kalau lagi cari tas harian, cek keranjang kuning ya!",
+    "sub": "Kalau lagi cari tas harian,|cek keranjang kuning ya!",
+    "action": "cta_point"
+   }
+  ]
+ }
+}

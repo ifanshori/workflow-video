@@ -1,0 +1,10 @@
+{
+ "id": "kantor-pagi",
+ "kind": "ugc",
+ "room": "office",
+ "ruang": "kantor",
+ "place": "the bright open-plan office in the morning, the place in <Picture 1>: light wood desks with black office chairs along the sides, large windows with the city behind, white walls and a light grey floor",
+ "light": "bright even daylight from the large windows",
+ "ambience_prompt": "Steady open-plan office ambience in the morning, constant soft air conditioning hum, faint keyboard typing and distant quiet office murmur, recorded on a phone, no clear voices, no music",
+ "ambience_file": "ambience.mp3"
+}

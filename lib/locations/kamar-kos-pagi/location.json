@@ -1,0 +1,10 @@
+{
+ "id": "kamar-kos-pagi",
+ "kind": "ugc",
+ "room": "bedroom",
+ "ruang": "kamar",
+ "place": "the small boarding-house bedroom in the morning, the place in <Picture 1>: a single bed with a light grey blanket, a small white desk with books and a desk lamp, a window with a sheer white curtain, white walls and a tiled floor",
+ "light": "soft morning daylight from the window on the right",
+ "ambience_prompt": "Constant loud electric standing fan whirring steadily in a small bedroom, steady motor hum and air rush the whole time, distant street traffic outside, recorded on a phone, no voices, no music",
+ "ambience_file": "ambience.mp3"
+}

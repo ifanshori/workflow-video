@@ -1,0 +1,24 @@
+{
+ "id": "mei",
+ "name": "Mei",
+ "kind": "joget",
+ "fictional": true,
+ "age": 22,
+ "description": "a young adult Chinese-Indonesian woman with fair warm-ivory skin, a soft oval East Asian face, gentle monolid dark eyes, a small natural nose and soft pink lips, her head uncovered, her long straight glossy black hair falling freely over her shoulders",
+ "face": "wajah.png",
+ "stills": {
+  "trotoar-putih": {
+   "image": "still-trotoar-putih.png",
+   "location": "trotoar-sudirman-pagi",
+   "outfit": "a loose white long-sleeved cotton blouse with a rounded collar tucked into high-waisted light blue wide-leg jeans and white sneakers",
+   "outfit_short": "the white long-sleeved blouse, the light blue wide-leg jeans and the white sneakers"
+  },
+  "lobi-pink": {
+   "image": "still-lobi-pink.png",
+   "location": "lobi-hotel-malam",
+   "outfit": "a soft pastel pink long-sleeved knit top with a modest crew neck, a long cream pleated midi skirt and white sneakers",
+   "outfit_short": "the pastel pink long-sleeved knit top, the long cream pleated midi skirt and the white sneakers"
+  }
+ },
+ "note": "Stills show the 15 Dec test backpack; regenerate stills per product (same face ref). Pick a location whose brightness matches the guide background (dark guide -> dark location) or the background drifts mid-clip."
+}

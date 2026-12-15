@@ -1,0 +1,10 @@
+{
+ "id": "ruang-tamu-siang",
+ "kind": "ugc",
+ "room": "living room",
+ "aecho": "0.85:0.42:18|36:0.2|0.1",
+ "place": "the simple living room at midday, the place in <Picture 1>: a grey fabric sofa against a light beige wall, a small wooden coffee table, a potted monstera and a framed abstract print",
+ "light": "soft daylight from the window on the left",
+ "ambience_prompt": "Steady quiet living room ambience at midday in an Indonesian house, constant soft fan hum, faint distant motorbikes and birds outside, recorded on a phone, no voices, no music",
+ "ambience_file": "ambience.mp3"
+}

@@ -1,0 +1,22 @@
+# Example manifest.  Free dry run:  bin/batch.sh batch/example.yaml --pods 1 --dry
+# Paid run (rents a GPU, calls ElevenLabs): drop --dry, only after docs/SETUP-AGENT.md steps 1-8.
+name: example
+product: products/example/product.json
+character: sasa            # lib/characters/<id>
+joget_character: mei
+gpu: "RTX 5090"
+on_demand: true            # interruptible preempted us once on 15 Dec; on-demand is the default
+max_price: 0.75            # $/h ceiling for the offer
+cost_cap_usd: 3.0          # hard cap for this session (GPU time); also sets the watchdog hard-stop hours
+hook_shots: [1]            # shots that get 2 seeds and an automatic pick
+hook_seeds: 2
+qa_retries: 2              # extra seeds per shot when QA fails
+ugc:
+  - {id: ugc-1, angle: kuliah}
+  - {id: ugc-2, angle: kerja}
+  - {id: ugc-3, angle: ootd}
+  - {id: ugc-4, angle: isi_tas}
+  - {id: ugc-5, angle: value}
+joget:
+  - {id: joget-1, trend: youre-under-arrest, still: trotoar-putih, segment: 636.5}
+  - {id: joget-2, trend: youre-under-arrest, still: lobi-pink, segment: 622}

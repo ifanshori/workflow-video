@@ -1,0 +1,20 @@
+{
+ "youre-under-arrest": {
+  "name": "You're Under Arrest (ILLIT)",
+  "source_video": "https://www.youtube.com/watch?v=SkyzbUHhVQY",
+  "trend_links": [
+   "https://moveclone.com/trends/",
+   "https://memefxai.com/tiktok-trends"
+  ],
+  "tiktok_sound_search": "ILLIT You're Under Arrest / 체포하겠어",
+  "guide_crop": "608:1080:522:0",
+  "segments": [
+   636.5,
+   622
+  ],
+  "guide_background": "black",
+  "framing": "from the top of her head down to her shoes",
+  "moves": "the same bouncy knees, the same pointing finger-gun hands toward the camera, the same arm swings, little shoulder bounces and hip sways, the same kicks and side steps, the same head tilts and happy smiles",
+  "note": "source dancer holds a small yellow prop in some segments -> it shows up in the render; prefer segments without it"
+ }
+}

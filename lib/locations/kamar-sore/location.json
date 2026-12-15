@@ -1,0 +1,11 @@
+{
+ "id": "kamar-sore",
+ "kind": "ugc",
+ "room": "bedroom",
+ "ruang": "kamar",
+ "place": "the tidy bedroom in the late afternoon, the place in <Picture 1>: a white study desk with a lamp, a pegboard on the wall, a bed with beige sheets and warm white walls",
+ "light": "soft afternoon daylight from the window",
+ "ambience_prompt": "Constant steady air conditioner hum filling a quiet bedroom the whole time, with faint birds chirping outside the window, recorded on a phone, no voices, no music",
+ "ambience_file": "ambience.mp3",
+ "note": "renders looked more like a living room"
+}

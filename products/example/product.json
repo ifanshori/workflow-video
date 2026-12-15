@@ -1,0 +1,52 @@
+{
+ "slug": "example",
+ "name": "Kaliya Awan Mini Backpack",
+ "brand": "Example Brand (fictional)",
+ "category": "soft_bag",
+ "price": 299000,
+ "price_text": "Rp299rb",
+ "price_spoken": "dua ratus sembilan sembilan ribu",
+ "photos": {
+  "reference": "products/example/photos/product-original.png",
+  "clean": "products/example/photos/product-clean.png"
+ },
+ "subject": "the grey crinkle-nylon mini backpack of <Picture 4>: a rounded top with a grey fabric top handle, two padded adjustable grey shoulder straps, a large zipped main compartment, a zipped front pocket with small organizer slots inside, grey zips and pullers, and a plain round grey fabric patch on the front. It is small, about the width of her torso, and keeps its soft rounded shape.",
+ "retention": "one grey crinkle-nylon mini backpack exactly as <Picture 4>, with its plain round grey patch.",
+ "shape_line": "The crinkled grey nylon keeps its soft rounded shape and the zips stay neat.",
+ "worn_text": "on both shoulders she wears the small grey crinkle-nylon mini backpack of <Picture 1>, its two padded grey straps over her shoulders and the soft rounded bag on her back",
+ "worn_short": "the grey mini backpack worn on both shoulders",
+ "short": "backpack",
+ "joget_motion_line": "The small grey backpack stays on her back with both padded straps over her shoulders, moving gently with her as one soft rounded bag.",
+ "qa_query": "a grey backpack",
+ "props": {
+  "inside": "a slim notebook and a small beige pouch",
+  "item": "a slim notebook",
+  "slots": "a pen and a card"
+ },
+ "features": {
+  "compartments": "dua kompartemen resleting",
+  "front_pocket": "kantong depan yang ada slot organizer",
+  "straps": "tali empuk yang bisa diatur",
+  "handle": "pegangan atas buat ditenteng",
+  "material": "nylon kerut yang enteng",
+  "capacity": "muat buku catatan sama pouch",
+  "colour": "abu-abu netral"
+ },
+ "forbidden_claims": [
+  "waterproof",
+  "anti air",
+  "ukuran/dimensi",
+  "laptop",
+  "sudah beli",
+  "review pembeli"
+ ],
+ "caption_tags": [
+  "#minibackpack",
+  "#tasransel",
+  "#racuntiktok",
+  "#tiktokshop",
+  "#keranjangkuning",
+  "#rekomendasitas"
+ ],
+ "_note": "Example product. Put YOUR product photo (clean, product only, neutral background) at photos.clean; photos are git-ignored. name/price/features/subject/retention describe that photo; forbidden_claims are rejected by plan.py."
+}

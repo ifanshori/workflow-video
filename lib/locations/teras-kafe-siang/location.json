@@ -1,0 +1,10 @@
+{
+ "id": "teras-kafe-siang",
+ "kind": "ugc",
+ "room": "café terrace",
+ "aecho": "0.9:0.25:11:0.06",
+ "place": "the outdoor terrace of a small café at midday, the place in <Picture 1>: a round wooden table, rattan chairs, green potted plants and a light brick wall",
+ "light": "soft open-shade daylight",
+ "ambience_prompt": "Steady outdoor cafe terrace ambience at midday in Jakarta, constant soft distant traffic, light breeze in leaves, faint cups and plates clinking far away, recorded on a phone, no clear voices, no music",
+ "ambience_file": "ambience.mp3"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "sasa",
+ "name": "Sasa",
+ "kind": "ugc",
+ "fictional": true,
+ "age": 23,
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "yAPFcApIW5eOPVEBGMru",
+  "voice_name": "Adista – Affiliate",
+  "model_id": "eleven_v4",
+  "settings": {
+   "stability": 0,
+   "similarity_boost": 0.8
+  },
+  "note": "v4 chosen 15 Dec 2026 A/B: 2.04 words/s, wider pitch range than v3; strip [tags] for v4"
+ },
+ "description": "a round Southeast Asian face, a low flat nose bridge, dark almond eyes, warm light-tan sawo matang skin with a few small blemishes, shoulder-length straight dark brown hair tucked behind one ear, light fresh makeup",
+ "face": "wajah.png",
+ "outfits": {
+  "kemeja-garis": {
+   "image": "badan-u1.png",
+   "text": "a light blue and white striped oversized cotton shirt worn open over a plain white t-shirt and dark blue straight jeans"
+  },
+  "blus-krem-kantor": {
+   "image": "badan-u2.png",
+   "text": "a neat cream short-sleeved satin blouse tucked into black high-waisted trousers with a thin black belt and small gold stud earrings"
+  },
+  "kardigan-sage": {
+   "image": "badan-u3.png",
+   "text": "a sage-green knit cardigan buttoned over a white t-shirt, a beige pleated midi skirt and a thin gold necklace"
+  },
+  "kaos-lilac": {
+   "image": "badan-u4.png",
+   "text": "a soft lilac crew-neck t-shirt and white wide-leg cotton trousers"
+  },
+  "kaos-hitam-jeans": {
+   "image": "badan-u5.png",
+   "text": "a fitted black crew-neck t-shirt tucked into light blue high-waisted jeans and small silver hoop earrings"
+  }
+ },
+ "image_prompt_face": "Head and shoulders smartphone selfie of a 23-year-old Indonesian woman with a round Southeast Asian face, low flat nose bridge, dark almond eyes, warm light-tan sawo matang skin, natural thick eyebrows, shoulder-length straight dark brown hair tucked behind one ear, light everyday makeup, friendly relaxed smile, plain oatmeal knit top, plain off-white wall, soft window daylight. Real smartphone photo, unretouched.",
+ "image_prompt_body_rule": "Full body head to shoes, arms loose, EMPTY hands (product comes only from the product picture; a bag in the body picture leaked an open pocket into renders), plain light grey wall."
+}

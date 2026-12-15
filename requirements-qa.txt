@@ -1,0 +1,4 @@
+# optional: local CPU fallback for qa/qa.py (OWLv2 detector). On the pod, QA runs on the GPU automatically.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+transformers

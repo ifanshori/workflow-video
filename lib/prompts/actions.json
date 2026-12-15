@@ -1,0 +1,125 @@
+{
+ "_note": "Action blocks for UGC shots. {P} = the product subject tag (<Subject 2>). Fields: start (completes 'At the first frame she is already standing two metres from the phone, ...'), act ('As she talks ...'), end ('..., and ...'), worn_back (true = QA checks bag is NOT centred on torso), shows (product features this shot can talk about). Learned 15 Dec 2026: never write 'toward the phone' (she leans into the lens); for worn-on-back shots write back three-quarters to camera ('facing the phone' made her wear it on the chest); end with her still holding the product (lowering the hand let the bag vanish).",
+ "hold_up": {
+  "start": "holding the closed {P} by its top handle in her right hand at chest height, smiling",
+  "act": "she lifts the product a little at chest height and turns it slowly to show its shape and material",
+  "end": "she holds it steady at chest height and smiles",
+  "shows": [
+   "material",
+   "shape"
+  ]
+ },
+ "curious_hold": {
+  "start": "holding the closed {P} in front of her chest with both hands, her head tilted with a curious look",
+  "act": "she raises her eyebrows and tilts her head a little, keeping the product at chest height",
+  "end": "she holds it still and smiles",
+  "shows": [
+   "hook"
+  ]
+ },
+ "knowing_hold": {
+  "start": "holding the closed {P} in front of her chest with both hands, one eyebrow slightly raised",
+  "act": "she speaks with a knowing friendly look and gives the product a small lift",
+  "end": "she holds it still and smiles",
+  "shows": [
+   "hook"
+  ]
+ },
+ "open_main": {
+  "start": "holding the closed {P} in front of her chest with both hands",
+  "act": "she slides the main zip pull halfway along the top and tilts the opened main compartment to the phone, {inside} visible inside",
+  "end": "she holds it still with both hands",
+  "shows": [
+   "main_compartment",
+   "capacity"
+  ]
+ },
+ "pull_item": {
+  "start": "holding {P} at chest height with its main zip open halfway along the top",
+  "act": "she lifts {item} halfway out of the main compartment with her right hand and slides it back in",
+  "end": "she keeps holding the product at chest height with both hands",
+  "shows": [
+   "capacity"
+  ]
+ },
+ "front_pocket": {
+  "start": "holding {P} at chest height in her left hand, its front pocket zipped half open",
+  "act": "she points with her right index finger at the small organizer slots inside the front pocket, {slots} in the slots",
+  "end": "she keeps holding the product at chest height with her left hand and smiles",
+  "shows": [
+   "front_pocket",
+   "organizer"
+  ]
+ },
+ "texture_touch": {
+  "start": "holding the closed {P} at chest height with her left hand",
+  "act": "she runs her right fingertips lightly over the material",
+  "end": "she keeps holding it steady at chest height",
+  "shows": [
+   "material"
+  ]
+ },
+ "handle_lift": {
+  "start": "holding the closed {P} by its top handle in her right hand at chest height",
+  "act": "she lifts the product gently up and down a little by the handle with an easy smile",
+  "end": "she holds it still by the handle",
+  "shows": [
+   "light",
+   "handle"
+  ]
+ },
+ "zips_tap": {
+  "start": "holding the closed {P} at chest height with her left hand",
+  "act": "she taps the main zip along the top, then the front pocket zip, with her right index finger",
+  "end": "she keeps holding the product at chest height with her left hand",
+  "shows": [
+   "compartments"
+  ]
+ },
+ "straps_show": {
+  "start": "holding {P} at chest height with its back toward the phone, the two padded straps in view",
+  "act": "she presses one padded strap with her thumb and lifts the product by the top handle",
+  "end": "she holds it by the handle at chest height",
+  "shows": [
+   "straps"
+  ]
+ },
+ "worn_back": {
+  "start": "wearing {P} on her back with both straps over her shoulders, her back three-quarters to the camera, turned to her left so the bag on her back fills the side of the frame, her face turned over her shoulder to the phone",
+  "act": "she gives a small light bounce on her heels and smiles over her shoulder",
+  "end": "she stays with her back three-quarters to the camera, the bag on her back in view",
+  "worn_back": true,
+  "shows": [
+   "wearable",
+   "straps",
+   "light"
+  ]
+ },
+ "worn_back_straps": {
+  "start": "wearing {P} on her back with both straps over her shoulders, her back three-quarters to the camera, turned to her left so the bag on her back fills the side of the frame, her face turned over her shoulder to the phone",
+  "act": "she slips her thumbs under both padded straps at shoulder height and slides them gently",
+  "end": "she rests her hands on the straps, her back still three-quarters to the camera",
+  "worn_back": true,
+  "shows": [
+   "straps"
+  ]
+ },
+ "outfit_hip": {
+  "start": "holding the closed {P} by its top handle in her right hand beside her hip",
+  "act": "she lifts the product a little and turns it slowly beside her outfit",
+  "end": "she holds it still beside her hip and smiles",
+  "shows": [
+   "style",
+   "colour"
+  ]
+ },
+ "cta_point": {
+  "start": "holding the closed {P} by its top handle in her right hand at chest height",
+  "act": "she points at the phone with her left index finger with a big bright smile",
+  "end": "she gives a small friendly wave with her left hand, still holding the product",
+  "shows": [
+   "cta",
+   "price"
+  ]
+ }
+}

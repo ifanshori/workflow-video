@@ -1,0 +1,7 @@
+# local (box) dependencies. The GPU pod installs its own stack (see config/pins.json).
+pyyaml>=6
+numpy>=1.26
+opencv-python-headless>=4.9
+pillow>=10
+scikit-image>=0.22
+yt-dlp

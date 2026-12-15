@@ -1,0 +1,15 @@
+# Mass-production manifest: 50 videos from one product, library images only, sharded over 4 pods.
+#   bin/batch.sh batch/mass.yaml --pods 4 --dry     (free: shows the shard plan)
+name: mass
+product: products/example/product.json
+character: sasa
+joget_character: mei
+gpu: "RTX 5090"
+on_demand: true
+max_price: 0.75
+cost_cap_usd: 12.0          # total for ALL pods (each pod gets cost_cap_usd / pods)
+hook_shots: [1]
+hook_seeds: 2
+qa_retries: 2
+ugc_auto: 40                # 40 UGC videos: 5 angles x rotating location/outfit
+joget_auto: 10              # 10 silent joget clips: rotating stills x trend segments
