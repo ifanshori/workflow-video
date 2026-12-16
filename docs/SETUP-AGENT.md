@@ -38,7 +38,12 @@ Nama variabel: `VAST_API_KEY` dan `ELEVENLABS_API_KEY` (lihat `.env.example` han
 bash scripts/prepare-pack.sh
 python3 .pack/ugc/alat/vast.py kunci-ssh
 ~~~
-Hasilnya folder `.pack/` (di-gitignore). Tanpa overlay, skrip pack belum ter-patch dan `bin/doctor.sh` akan GAGAL: lihat spesifikasi di `docs/PACK-OVERLAY.md`.
+Hasilnya folder `.pack/` (di-gitignore):
+- `.pack/ugc/` dan `.pack/joget/`: dipakai pipeline batch otomatis (`bin/batch.sh`).
+- `.pack/cepat-pi-h3/{1-komika,2-drama,3-dracin,4-joget,5-lipsync,6-ugc,7-sejarah}/` dan `.pack/kualitas-prism/{...7 resep yang sama...}/`: semua resep kedua mesin, salinan asli paket + alat/templat tertanamnya, sebagai resep/panduan (tidak tersambung ke batch otomatis).
+- `.pack/skills/`, `.pack/BACA-DULU.txt`, `.pack/NOTICE.txt`.
+
+Versi paket yang bisa dibaca langsung ada di `private/pack/`. Tanpa overlay, skrip pack belum ter-patch dan `bin/doctor.sh` akan GAGAL: lihat spesifikasi di `docs/PACK-OVERLAY.md`.
 Foto produk: taruh di `products/<slug>/photos/product-clean.png` dan sesuaikan `products/<slug>/product.json` (nama, harga, fitur, deskripsi subjek).
 
 **6. Cek lingkungan (gratis)**

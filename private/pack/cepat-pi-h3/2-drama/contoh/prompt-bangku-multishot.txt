@@ -1,0 +1,32 @@
+r34l1sm
+
+subject_definitions:
+<Subject 1> is NADIA, the very pretty young Indonesian woman with light-tan sawo matang skin of <Picture 2>: a soft oval Southeast Asian face, a small beauty mark beside the right corner of her lips, long dry wavy black hair; a camel office blazer over a cream silk blouse, black trousers, a black leather bag. On the bench she sits on the LEFT, exactly as in <Picture 1>.
+<Subject 2> is RAKA, the young Indonesian man with brown skin of <Picture 3>: a lean Southeast Asian face, a thin moustache and short stubble, short messy black hair wet from the rain; a wet dark olive green zip jacket over a dark grey t-shirt, dark jeans, black sneakers, a black open-face helmet. On the bench he sits on the RIGHT, exactly as in <Picture 1>.
+<Subject 3> is the bench of the roadside bus stop shelter in Jakarta of <Picture 1>, late at night in heavy rain: the long perforated dark metal bench, the grey see-through metal mesh back panel with the faded yellow board behind her, the curved dull green rusty corrugated roof on thin green posts, the wet concrete floor, the rainy road and its orange lights seen through the mesh.
+<Audio 1> is the complete finished soundtrack of this video: heavy rain on the tin roof the whole time, the metal bench creaking twice, her voice and his voice taking turns. Use <Audio 1> exactly as it is. Speaker S1 is the voice of <Subject 1>. Speaker S2 is the voice of <Subject 2>.
+
+summary:
+[reference generation + audio reference] The target video is a 13-second dialogue scene in six shots at the bench of <Subject 3> on a rainy night, every shot a close single of one person: she says they will wait, he sits down beside her, close, with a small gap between them, as in <Picture 1>; she asks flatly whether he drives for an app now, he answers it is only while he waits for a job call, she tells him she left him for a different reason than his lost job, and he asks softly why.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 3], [Shot 5]): fully_preserved - her face from <Picture 2> with the beauty mark beside the right corner of her lips, her dry long wavy black hair, the camel blazer, cream blouse and black bag; seated on the left of the bench as in <Picture 1>.
+<Subject 2> (appears in [Shot 2], [Shot 4], [Shot 6]): fully_preserved - his face from <Picture 3>, his wet hair, the wet olive jacket, grey t-shirt, jeans and black helmet; seated on the right of the bench as in <Picture 1>.
+<Subject 3> (appears in every shot): fully_preserved - the bench, the mesh with the yellow board behind her, the green roof and posts, the rain and the road lights of <Picture 1>.
+<Audio 1>: fully_copy - the whole soundtrack is kept exactly as recorded; each person's lips move only with their own words heard in it.
+
+detailed_description:
+Lip-sync: every word in <Audio 1> comes from the lips of the person whose voice it is, at that exact moment, with clear articulation, the jaw and lips moving on every syllable; when a voice stops, those lips close. Everyone who is listening keeps their lips closed.
+The target video is ordinary vertical 9:16 phone footage on the bench of <Picture 1> at night, the phone held still in each shot, natural colours, uneven orange street light, real everyday skin with fine pores. Everything moves naturally at real-life speed. Each shot is a clean hard cut to a medium close-up of one person, seen from the front, from the chest up. The two of them sit side by side exactly as in <Picture 1>, Nadia on the left and Raka on the right, bodies facing forward toward the road; she turns her head toward the right side of the frame to look at him, he turns his head toward the left side of the frame to look at her; both look away from the camera.
+[Shot 1] A medium close-up of <Subject 1> standing beside the bench under the roof, the mesh and the yellow board soft behind her, her head turned toward the right side of the frame. From 0.35 to 0.83 seconds <Subject 1> (S1), quiet and cool, says the words heard in <Audio 1>, her lips and jaw moving on every syllable: <d>[Indonesian] Tunggu dulu.</d> Then her lips close and she lowers herself to sit.
+[Shot 2] At 00:01.200 the shot cuts to a medium close-up of <Subject 2> standing under the roof edge, the mesh, a green back post and the blurred road lights behind him, rain dripping from his hair. At 3.10 seconds he sits down on the bench beside her, the bench creaking, the helmet on his knees, and looks down at it. His lips stay closed.
+[Shot 3] At 00:04.200 the shot cuts to a medium close-up of <Subject 1> sitting on the bench, the yellow board soft behind her, her head turned toward the right side of the frame. From 4.57 to 5.75 seconds <Subject 1> (S1), flat and guarded, says the words heard in <Audio 1>, her lips and jaw moving on every syllable: <d>[Indonesian] Kamu ngojol sekarang?</d> Then her lips close.
+[Shot 4] At 00:05.950 the shot cuts to a medium close-up of <Subject 2> sitting on the bench, the mesh, the green back post and the blurred road lights soft behind him, his head turned toward the left side of the frame. From 6.17 to 7.49 seconds <Subject 2> (S2), low and plain, says the words heard in <Audio 1>, his lips and jaw moving on every syllable: <d>[Indonesian] Sambil nunggu panggilan kerja.</d> Then his lips close.
+[Shot 5] At 00:07.750 the shot cuts to the medium close-up of <Subject 1>. She looks down at her bag for a moment with her lips closed, then lifts her eyes to him on the right side of the frame. From 9.45 to 12.35 seconds <Subject 1> (S1), slowly, holding back tears, says the words heard in <Audio 1>, her lips and jaw moving on every syllable: <d>[Indonesian] Aku ninggalin kamu bukan karena kamu nganggur.</d> Then her lips close.
+[Shot 6] At 00:12.550 the shot cuts to the medium close-up of <Subject 2>, his head turned toward her on the left side of the frame. From 12.75 to 13.15 seconds <Subject 2> (S2) asks softly the word heard in <Audio 1>, his lips moving on both syllables: <d>[Indonesian] Terus?</d> Then his lips close and he keeps looking at her.
+
+overall_soundscape:
+Exactly the sound of <Audio 1>: heavy rain on the tin roof, the bench creaking, her voice and his voice on the bench.
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,65 @@
+BACA SEMUA SAMPAI SELESAI (berkas ini dan berkas resep .md-nya) sebelum melakukan apa pun.
+
+PAKET KOMPLIT, OPIKPUN AI (v2.6.4, November 2026)
+
+Resep video AI dengan MiniMax H3, masing-masing satu berkas untuk agen AI-mu. Tiap resep ada dalam DUA versi:
+
+  cepat-pi-h3/      mesin pi-H3 2 langkah: render lebih cepat, sewa GPU lebih hemat. Pilih ini dulu.
+  kualitas-prism/   resep yang sama dengan mesin PRISM 8 langkah (lipsync: mesin H3 Ultra). Lebih lambat: terukur 2,3-4x
+                    di pod yang sama (ugc, drama, sejarah, dracin, joget); komika dan lipsync belum diukur di pod yang sama.
+                    Untuk shot yang butuh kamera benar-benar diam (mis. komika klip panjang) atau kalau hasil versi cepat
+                    kurang cocok untukmu.
+  skills/           gambar-codex, nano-banana: skill pembuat gambar untuk agen AI-mu; cek-video-agy: penilai klip hasil
+                    render (omongan, alur cerita, shot, anatomi, AI slop) lewat Gemini/agy, pilihan (lihat BACA-skill.txt)
+  NOTICE.txt        lisensi model yang dipakai
+
+Isi tiap versi (nama folder sama di kedua versi):
+  1-komika/    KOMIKA-AI.md    komika/stand-up AI satu tokoh, bibir terkunci ke suara (+ ebook PDF)
+  2-drama/     DRAMA-AI.md     drama pendek berdialog dua tokoh ala FTV, plus FaceRefine wajah jauh
+  3-dracin/    DRACIN-AI.md    trailer/episode drama Cina dengan jurus, efek, narator, musik
+  4-joget/     JOGET-AI.md     video try-on joget untuk affiliate (baju dari foto listing, gerak dari video tren)
+  5-lipsync/   LIPSYNC-AI.md   video lipsync lagu: tokoh menyanyikan lagu, bibir terkunci ke rekamannya
+  6-ugc/       UGC-AI.md       video review produk ala rekaman HP (UGC) untuk affiliate, 4 shot berdialog
+  7-sejarah/   SEJARAH-AI.md   Shorts sejarah dan profil tokoh: riset 2 sumber, narator, peta animasi, kartu fakta
+
+Pakai SATU versi per proyek: jangan mencampur berkas cepat dan kualitas di folder kerja yang sama.
+Kedua versi bisa memakai pod GPU yang sama, tapi pasang-pod.sh tiap versi mengunduh modelnya sendiri.
+Contoh (gambar, prompt, dan di sebagian paket video) ada di folder contoh/ versi cepat; isinya berlaku untuk kedua versi.
+Salin folder contoh/ itu juga ke folder kerja kalau agenmu perlu membuka contohnya.
+Resep baru dan perbaikan masuk ke paket yang sama; unduh ulang dari halaman pembelian, gratis.
+
+Bisa dipakai dengan agen AI apa pun yang bisa membaca berkas dan menjalankan perintah terminal:
+Claude Code, Codex, Antigravity, dan sejenisnya.
+Claude Code bisa dipakai di terminal ATAU di aplikasi Claude Desktop (Mac/Windows). Di Claude Desktop pilih CODE, BUKAN Chat
+(Chat biasa tidak bisa menjalankan skrip di laptopmu). Pilih folder kerjamu, lalu masukkan berkas .md ke kotak obrolan.
+
+Cara mulai (sama untuk semua resep):
+  1. Pilih versinya (mulai dari cepat-pi-h3) dan resepnya, misalnya cepat-pi-h3/1-komika.
+  2. Buat satu folder kerja baru, lalu salin berkas .md resep itu ke sana.
+  3. Pasang skill pembuat gambar: salin skills/gambar-codex atau skills/nano-banana ke ~/.claude/skills/ (agen lain: lihat skills/BACA-skill.txt).
+     Punya langganan Google AI? Salin juga skills/cek-video-agy supaya agen menilai tiap klip sebelum dirakit.
+  4. Buka agen AI-mu dari folder kerja itu. Kalau ditanya apakah folder ini dipercaya, pilih "Yes".
+  5. Masukkan berkas .md itu ke jendela agen, lalu ketik:
+       Baca berkas ini sampai habis, lalu bantu aku bikin videonya.
+  6. Jawab pertanyaannya. Agen yang membongkar skrip, mengecek laptopmu, dan minta izin dulu sebelum langkah yang berbayar.
+
+Video panduan lengkap (cara bikin API key vast.ai dan ElevenLabs, sewa dan hapus GPU, sampai mulai resep):
+  https://youtu.be/nbX2Slbp1wU
+
+Yang dibutuhkan (rinciannya di bab 2 tiap berkas):
+  - satu langganan agen AI pilihanmu;
+  - pembuat gambar: Codex ATAU Nano Banana di aplikasi Gemini;
+  - ElevenLabs untuk suara (kecuali resep joget dan lipsync);
+  - akun vast.ai + kunci API, isi kredit minimal $5. Agen yang mencari pod RTX 5090 dengan internet kencang dan
+    bandwidth termurah, menyewanya (sesudah kamu setuju), dan menghapusnya lagi lewat alat/vast.py.
+
+Penting:
+  - Pod GPU harus DIHAPUS sesudah selesai, bukan cuma dimatikan: pod yang dimatikan tetap ditagih penyimpanannya.
+    Penjaga pod di resep menghapusnya otomatis selama laptopmu menyala dan penjaganya jalan (laptop jangan tidur atau ditutup);
+    sesudah selesai, cek halaman Instances di vast.ai harus kosong.
+  - Baca sendiri lisensi MiniMax H3 (tautan di NOTICE.txt). Pod GPU boleh disewa di negara mana pun.
+  - Jangan memakai wajah atau suara orang nyata tanpa izin tertulisnya. Resep sejarah punya aturannya sendiri untuk
+    tokoh publik (hanya dari belakang atau berwajah rekaan, fakta dua sumber). Selalu beri label AI saat posting.
+  - Lagu: pakai lagu yang boleh kamu pakai.
+  - Kunci akunmu simpan sendiri; jangan ditempel ke obrolan atau dibagikan.
+  - Paket ini untuk pemakaian pribadi pembeli; jangan dibagikan ulang.

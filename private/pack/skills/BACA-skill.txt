@@ -1,0 +1,22 @@
+SKILL UNTUK AGEN AI-MU
+
+Pembuat gambar (dipakai semua resep untuk tokoh, plat lokasi, keyframe, still patokan):
+
+  gambar-codex/   gambar lewat Codex CLI (langganan ChatGPT yang memuat Codex)
+  nano-banana/    gambar Nano Banana (langganan Google AI): utamanya lewat Google Flow (gambar gratis; prompt siap tempel
+                  di nano-banana/flow-prompt.md), atau aplikasi Gemini, atau Antigravity CLI
+
+Cukup pakai SALAH SATU.
+
+Penilai video (pilihan, kalau punya langganan Google AI + Antigravity CLI `agy`):
+  cek-video-agy/  nilai tiap klip hasil render sebelum pasca dan rakit: omongan dan bibir, alur cerita, shot dan kamera,
+                  anatomi (tangan, badan, wajah), dan kesan AI slop. Hasilnya LOLOS / PERLU DIPERBAIKI dengan detik.
+
+Claude Code (terminal maupun aplikasi Claude Desktop bagian Code): salin foldernya ke ~/.claude/skills/ , misalnya
+    cp -r gambar-codex ~/.claude/skills/
+    cp -r nano-banana ~/.claude/skills/
+    cp -r cek-video-agy ~/.claude/skills/
+lalu buka sesi baru. Agen akan memakainya sendiri saat resep butuh gambar, atau panggil dengan /gambar-codex / /nano-banana.
+
+Agen lain (Codex, Antigravity, dll.): masukkan SKILL.md-nya ke agen bersama berkas resep, dan bilang
+"pakai cara di SKILL.md ini untuk bikin gambarnya".

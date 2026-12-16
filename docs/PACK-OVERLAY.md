@@ -1,5 +1,27 @@
 # Recipe pack, private overlay and prompt templates
 
+> **This repo is PRIVATE** and bundles the licensed pack and the private overlay in `private/` (`prepare-pack.sh` uses them automatically).
+> The text below was written for the earlier public version; the license rules still apply: never make this repo public or share `private/`.
+
+**Isi paket lengkap di repo ini** (zip `private/Paket-Komplit-OpikPun-AI-v2.6.4.zip` + versi terbuka/bisa dibaca di `private/pack/`):
+dua mesin (`cepat-pi-h3` = pi-H3 2 langkah, `kualitas-prism` = PRISM 8 langkah), masing-masing 7 resep, plus `skills/`, `BACA-DULU.txt`, `NOTICE.txt`.
+
+| resep | isi |
+|---|---|
+| `1-komika` | komika/stand-up AI satu tokoh, bibir terkunci ke suara (+ ebook PDF) |
+| `2-drama` | drama pendek berdialog dua tokoh ala FTV (+ FaceRefine) |
+| `3-dracin` | trailer/episode drama Cina dengan jurus, efek, narator, musik |
+| `4-joget` | video try-on joget affiliate |
+| `5-lipsync` | video lipsync lagu |
+| `6-ugc` | video review produk ala UGC, 4 shot berdialog |
+| `7-sejarah` | Shorts sejarah dan profil tokoh |
+| `skills/` | gambar-codex, nano-banana, cek-video-agy |
+
+`bash scripts/prepare-pack.sh` memasang semuanya ke `.pack/` (di-gitignore):
+- `.pack/ugc/` dan `.pack/joget/` = cepat-pi-h3 6-ugc / 4-joget + private overlay + `tools/*.sh` + font. **Hanya dua folder ini yang dipakai pipeline batch otomatis** (`bin/batch.sh`).
+- `.pack/cepat-pi-h3/<resep>/` dan `.pack/kualitas-prism/<resep>/` = berkas resep (panduan .md, `contoh/`, PDF) + alat/templat yang tertanam di panduan. Salinan asli paket (tidak di-patch), dipasang sebagai resep/panduan untuk dijalankan manual sesuai panduannya.
+- `.pack/skills/`, `.pack/BACA-DULU.txt`, `.pack/NOTICE.txt`.
+
 This pipeline orchestrates tool scripts that belong to the paid **"Paket Komplit OpikPun AI v2.6.4"** (personal-use license, not redistributable).
 Therefore this public repo contains **none** of: the pack's recipes/guides, ComfyUI graphs, its scripts, its prompt templates, or our patched
 versions of its scripts. What you need on every new machine:
@@ -36,5 +58,6 @@ batch.py relies on these behaviours (verified by `bin/doctor.sh` / `check_pack()
 **`alat/pasca.py`** (ugc and joget): accept `--ssh lokal` = run on the pod itself (local bash/cp instead of ssh/scp) so RIFE runs on the pod.
 **templates**: the burned-in caption template (`templat/teks.ass`) must contain no "AI"/model-name text; the caption/info texts must not use buyer-review framing.
 
-## Licensing rules for contributors
+## Earlier notes (from the public version)
+
 Do not add pack files, patches containing pack lines, pack prompt text, generated media or product photos to this repo. `.gitignore` blocks the usual paths; the secret scan does not detect license problems, so check manually.

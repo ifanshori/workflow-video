@@ -1,8 +1,10 @@
 #!/bin/bash
-# prepare-pack.sh: build the private working copy .pack/ (git-ignored) from YOUR OWN copy of the paid recipe pack.
+# prepare-pack.sh: build the private working copy .pack/ (git-ignored) from the paid recipe pack (bundled in private/ in this private repo).
 #   export PACK_DIR=/path/to/Paket-Komplit-OpikPun-AI-v2.6.4      # unzipped folder (or the .zip)
 #   export PACK_OVERLAY=/path/to/affiliate-private-overlay.tgz     # optional: private patches/templates/library images (see docs/PACK-OVERLAY.md)
 #   bash scripts/prepare-pack.sh
+# Also installs ALL recipes of BOTH engines (cepat-pi-h3, kualitas-prism) into .pack/<engine>/<recipe>/ plus .pack/skills/,
+# .pack/BACA-DULU.txt and .pack/NOTICE.txt (pristine pack copies, not patched). Only .pack/ugc and .pack/joget are used by bin/batch.sh.
 # Idempotent: code files in .pack/ are rebuilt from the pristine pack each time; runtime dirs (state/, mentah/, ...) are kept.
 set -euo pipefail
 cd "$(dirname "$0")/.."; ROOT=$(pwd)
@@ -15,8 +17,9 @@ die() { echo "[prepare-pack] ERROR: $*" >&2; exit 1; }
 PY=python3; [ -x .venv/bin/python ] && PY=.venv/bin/python
 T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
 
-say "1/5 unpacking the pack's embedded tool files (cepat-pi-h3 engine)"
-$PY scripts/unpack_pack.py "$PACK_DIR" "$T/w"
+say "1/5 unpacking the pack's embedded tool files (cepat-pi-h3 engine: 6-ugc + 4-joget for the batch pipeline)"
+say "    + installing the whole pack (both engines x 7 recipes, skills, BACA-DULU, NOTICE) into .pack/"
+$PY scripts/unpack_pack.py "$PACK_DIR" "$T/w" --all "$ROOT/.pack" || die "could not install the full pack into .pack/"
 
 OV=""
 if [ -n "${PACK_OVERLAY:-}" ]; then OV=$PACK_OVERLAY; elif [ -e private-overlay ]; then OV=private-overlay; elif ls ./affiliate-private-overlay*.tgz >/dev/null 2>&1; then OV=$(ls ./affiliate-private-overlay*.tgz | head -1); fi
@@ -39,6 +42,7 @@ say "4/5 writing .pack/"
 mkdir -p .pack/ugc .pack/joget
 cp -a "$T/w/ugc/." .pack/ugc/; cp -a "$T/w/joget/." .pack/joget/
 chmod +x .pack/*/alat/*.sh .pack/*/alat/*.py 2>/dev/null || true
+chmod +x .pack/*/*/alat/*.sh .pack/*/*/alat/*.py .pack/skills/*/alat/*.sh 2>/dev/null || true
 
 say "5/5 fonts (Lato, SIL OFL) for burned-in captions"
 mkdir -p .pack/ugc/fonts

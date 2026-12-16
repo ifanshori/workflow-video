@@ -1,0 +1,48 @@
+MiniMax H3 is licensed under the MiniMax H3 Community License Agreement, Copyright © 2026 MiniMax. All Rights Reserved.
+License: https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE
+(Komersial di bawah 20 juta dolar AS per tahun, dengan tulisan "MiniMax H3".)
+
+Paket ini tidak membagikan bobot model apa pun. Semua model diunduh pembeli langsung dari sumber resminya oleh alat/pasang-pod.sh
+tiap resep. Mesin render: versi cepat-pi-h3 = MiniMax H3 ref2va + pi-H3 2 langkah; versi kualitas-prism = PRISM 8 langkah
+(lipsync: Singularity + turbo).
+
+Model khusus versi kualitas-prism:
+  PRISM_DMAD_PDMD_int8                     https://huggingface.co/OliviaRossi/Minimax-h3_Singularity-x-10Eros-Max_PRISM
+                                           (mengikuti lisensi model sumbernya: Singularity Apache-2.0; 10Eros-Max: lisensi MiniMax H3 + LTX 2.3, Wan 2.2, Krea 2)
+  Singularity v1.3 (lipsync)               https://huggingface.co/WarmBloodAban/Minimax-h3_Singularity   (lihat kartu model; turunan MiniMax H3)
+  LoRA ref2v turbo 4-step (lipsync)        https://huggingface.co/Comfy-Org/MiniMax-H3   (lisensi MiniMax H3)
+  SageAttention (lipsync, dibangun di pod) https://github.com/thu-ml/SageAttention   (lihat repo)
+  RES4LYF (sejarah, jadwal beta57)         https://github.com/ClownsharkBatwing/RES4LYF   (lihat repo)
+
+Model versi cepat-pi-h3 dan model bersama:
+  MiniMax H3 (UNET minimax_h3_ref2va_pruned_int8_convrot, VAE video & audio, encoder)
+                                           https://huggingface.co/Comfy-Org/MiniMax-H3   (lisensi MiniMax H3)
+  pi-H3 2 langkah (pi_h3_2step_adapter)    https://huggingface.co/Lakonik/pi-H3   (MiniMax H3 Community License, turunan MiniMax H3)
+  Molmo2-8B MiniMax H3 (encoder)           https://huggingface.co/Alissonerdx/Molmo2-8B-Minimax-H3   (Apache-2.0)
+  Realism People LoRA                      https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA   (lisensi MiniMax H3)
+  MysticXXX MMH3 V4 (resep komika)         https://huggingface.co/yufusoft/MysticXXX_MMH3-V4 · https://civitai.com/models/2856467
+  LoRA TARA (resep joget)                  https://huggingface.co/Alissonerdx/Minimax-H3-ComfyUI   (lihat kartu model)
+  face_yolov8m (FaceRefine)                https://huggingface.co/Bingsu/adetailer   (lihat kartu model)
+  InsightFace (FaceRefine, pengenal wajah)  https://github.com/deepinsight/insightface   (kode MIT; model wajah bawaannya
+                                           untuk riset non-komersial: baca lisensinya sendiri sebelum memakai FaceRefine untuk komersial)
+  ultralytics (detektor wajah FaceRefine)  https://github.com/ultralytics/ultralytics   (AGPL-3.0, diunduh pembeli sendiri)
+  RIFE 4.7 (60 fps)                        https://github.com/Fannovel16/ComfyUI-Frame-Interpolation   (lihat repo)
+  DLSS5 (opsional)                         https://github.com/Konohamaru04/ComfyUI-NVIDIA-DLSS-Frame-Interpolation
+                                           (build komunitas, bukan rilis resmi NVIDIA)
+  RobustVideoMatting (resep joget, ganti latar)  https://github.com/PeterL1n/RobustVideoMatting   (GPL-3.0, diunduh pembeli sendiri)
+
+Custom node ComfyUI (masing-masing dengan lisensi repositorinya):
+  ComfyUI-piFlow (Lakonik, Apache-2.0, node "Load LakonLab Adapter" dan "pi-Flow Scheduler"), ComfyUI-Molmo2-H3, KJNodes,
+  VideoHelperSuite, comfyui-minimax-h3-audio-T8, H3-FaceRefine, Impact Pack, BFSNodes (resep joget), Frame-Interpolation,
+  RH-DLSS5 (bila DLSS dipilih), ComfyUI-H3-NativeAudioLock (Shrek3OnVH5), Impact-Subpack, scenedetect, RES4LYF (sejarah
+  versi kualitas), dan lainnya yang dipasang pasang-pod.sh.
+
+Perakitan di laptop:
+  ffmpeg, Python, Blender (opsional, GPL-3.0, diunduh pembeli sendiri; skrip denah.py hanya memakai Blender)
+  HyperFrames (resep sejarah)              https://github.com/heygen-com/hyperframes   (Apache-2.0)
+  GSAP (resep sejarah)                     https://gsap.com/standard-license   (GSAP Standard "no charge" License)
+  Data peta Natural Earth (resep sejarah)  https://www.naturalearthdata.com   (domain publik, diunduh pembeli sendiri)
+  Font contoh: Poppins, Plus Jakarta Sans, Lato, League Gothic, Oswald, Ma Shan Zheng (dracin) (SIL Open Font License), dari Google Fonts.
+
+Gambar, video, dan prompt di folder contoh/ adalah bahan produksi OpikPun AI untuk pemakaian pribadi pembeli sebagai acuan;
+jangan diunggah ulang.

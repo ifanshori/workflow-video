@@ -1,0 +1,27 @@
+r34l1sm
+
+subject_definitions:
+<Subject 1> is RAKA, the young Indonesian man with brown skin of <Picture 2>: a lean Southeast Asian face, a thin moustache and short stubble, short messy black hair; a dark olive green zip jacket over a dark grey t-shirt, dark jeans, black sneakers, his black open-face helmet in his right hand.
+<Subject 2> is the motorbike of <Picture 1>: a black and silver Indonesian underbone motorbike with a step-through frame, a front leg shield and a long flat seat, parked side-on at the curb on its side stand. It stays exactly this motorbike, in the same place, for the whole video.
+<Subject 3> is the curb in front of the roadside bus stop shelter in Jakarta of <Picture 1>, late at night: the edge of the dull green corrugated roof, a thin green post, the black and white striped curb, the asphalt road, the orange street lamps and the palm trees beyond.
+<Audio 1> is the complete finished soundtrack of this video: a quiet humid night, the first heavy raindrops, then a sudden heavy downpour on the tin roof and the road, three hurried footsteps splashing into fresh puddles, then his voice. Use <Audio 1> exactly as it is; the rain, every step and every word happen exactly when they are heard. Speaker S1 is the voice of <Subject 1>.
+
+summary:
+[reference generation + audio reference] The target video is one continuous 6.5-second shot from inside the shelter of <Subject 3>: <Subject 1> stands beside his motorbike on a dry night, a sudden heavy downpour starts all over the street, he hurries three steps back under the edge of the shelter roof toward the camera, his hair and jacket getting soaked, and asks the woman off the left of the frame, hesitantly, whether they ride through the rain or wait until it eases.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - his face from <Picture 2>, the olive jacket, grey t-shirt, jeans, sneakers and helmet.
+<Subject 2> (appears in [Shot 1]): fully_preserved - the exact underbone motorbike of <Picture 1>, parked at the curb the whole time.
+<Subject 3> (appears in [Shot 1]): fully_preserved - the roof edge, the post, the striped curb, the road, the lamps and the palm trees of <Picture 1>.
+<Audio 1>: fully_copy - the whole soundtrack is kept exactly as recorded; his lips move only with his own line and stay closed before it.
+
+detailed_description:
+Lip-sync: every word in <Audio 1> comes from his lips at that exact moment, with clear articulation, the jaw and lips moving on every syllable; when his voice stops, his lips close.
+The target video is an ordinary vertical 9:16 phone video recorded from inside the right end of the shelter at standing height, whose first frame is exactly the photograph <Picture 1>, with him and the motorbike exactly where they are in it. The phone is held still, so the frame stays exactly the same from the first frame to the last frame. Everything moves naturally at real-life speed. Natural colours, uneven orange street light.
+[Shot 1] (0 to 6.6 seconds) One continuous unbroken shot. From the first frame the road is dry and <Subject 1> stands on the sidewalk in front of the rear half of the motorbike, between the motorbike and the camera, his face lifted toward the dark sky. The motorbike stays parked behind him the whole time and he stays on the sidewalk side of it. At 0.40 seconds the first big raindrops fall out of the sky over the whole street, dark wet spots appearing all over the asphalt, on the motorbike seat and on his shoulders. From 0.9 seconds heavy rain pours down from the sky over the entire street at once, the whole road turning dark and shiny, drops bouncing off the asphalt and the motorbike everywhere. At 1.4 seconds he flinches, hunches his shoulders against the rain and turns toward the shelter, the helmet still in his right hand. He hurries three steps straight toward the camera across the wet sidewalk, each sneaker landing with a small splash on the wet pavement: his left sneaker at 2.40 seconds, his right sneaker at 2.78 seconds and his left sneaker at 3.15 seconds, and he stops just under the edge of the roof, now seen from the waist up, rain dripping from his hair, the motorbike behind him in the rain. The rain falls only outside the roof edge; under the roof it is dry. From 3.76 to 6.30 seconds <Subject 1> (S1), a young Indonesian man, looking at the woman off the left of the frame, asks hesitantly, his lips and jaw moving on every syllable: <d>[Indonesian] Mau tembus hujan, apa nunggu reda dulu?</d> Then his lips close and he waits for her answer until the last frame, his face turned toward the left of the frame, away from the camera.
+
+overall_soundscape:
+Exactly the sound of <Audio 1>: a quiet night, the first heavy drops, a sudden downpour on the tin roof and the road, three hurried wet footsteps, then his voice.
+
+non_diegetic_music:
+N/A

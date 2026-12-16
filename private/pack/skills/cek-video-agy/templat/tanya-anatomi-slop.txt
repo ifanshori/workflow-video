@@ -1,0 +1,31 @@
+Tonton video {{VIDEO}} dari awal sampai akhir. Video ini TANPA suara dan sengaja DIPERLAMBAT 4 kali supaya gerakan kecil
+kelihatan. {{CATATAN_DETIK}}
+
+Kamu pemeriksa anatomi dan cacat gambar untuk video AI. Tugasmu BUKAN memberi nilai, tetapi mencari cacat yang nyata.
+Yang diminta pembuatnya (supaya kamu tahu mana yang memang disengaja):
+=== YANG DIMINTA ===
+{{MAKSUD}}
+=== SELESAI ===
+
+Periksa tiap orang di video, frame demi frame:
+1. TANGAN: jumlah jari tiap tangan (harus 5), jari yang menyatu, memanjang, bengkok aneh, atau hilang; tangan ketiga; tangan
+   yang menembus benda, wajah, atau badan; benda yang dipegang berubah bentuk atau melebur ke tangan.
+2. BADAN: lengan/kaki tambahan atau hilang, sendi menekuk ke arah yang mustahil, leher terlalu panjang, proporsi badan berubah
+   di tengah video, badan melebur ke baju, kursi, atau orang lain, kaki meluncur di lantai tanpa melangkah.
+3. WAJAH: mata tidak simetris atau menatap ke arah berbeda, gigi melebur atau terlalu banyak, wajah berubah menjadi orang lain,
+   telinga/hidung berubah bentuk, kulit plastik licin tanpa pori.
+4. LATAR DAN BENDA: benda yang meleleh, berubah bentuk, muncul atau hilang; garis lurus (pintu, meja, tepi panggung) yang
+   bengkok atau bergelombang; tulisan yang berubah-ubah; pola kain yang berenang.
+5. GERAK: gerakan yang terlalu licin seperti melayang, kecepatan tidak wajar, rambut atau kain yang bergerak tanpa angin
+   atau melawan gerak badan.
+
+Kalau ada yang disengaja menurut naskah (efek, sihir, gerak cepat), jangan dihitung cacat.
+Sebut hanya yang benar-benar terlihat. Jangan mengarang cacat untuk mengisi daftar.
+
+Akhiri jawabanmu dengan SATU blok JSON persis seperti ini (tanpa teks sesudahnya):
+```json
+{"lolos": true atau false,
+ "temuan": [{"detik": "0:03.5", "hal": "anatomi|latar|gerak|slop", "parah": "berat|sedang|ringan", "apa": "kalimat singkat"}],
+ "ringkas": "satu kalimat"}
+```
+"lolos" = false kalau ada minimal satu temuan "berat". "berat" = penonton biasa akan langsung melihatnya.

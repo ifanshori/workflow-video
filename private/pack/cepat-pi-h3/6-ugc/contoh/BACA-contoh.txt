@@ -1,0 +1,4 @@
+Contoh hasil resep UGC AI (tokoh rekaan buatan Codex, produk polos tanpa merek, November 2026)
+
+hasil-ugc-tumbler.mp4   video jadi 9:16, 60 fps, 26 dtk. Warna versi ini memakai poles internal kami;
+                        resep di paket memakai poles ffmpeg tanpa LUT, jadi warnanya bisa sedikit beda.

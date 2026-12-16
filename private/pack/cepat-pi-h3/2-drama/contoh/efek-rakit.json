@@ -1,0 +1,157 @@
+{
+ "lapisan": [
+  [
+   "hujan-deras",
+   23.6,
+   -30,
+   true,
+   1.0,
+   51.1,
+   2.0
+  ],
+  [
+   "hujan-mulai",
+   15.5,
+   null,
+   false,
+   1.5,
+   23.6,
+   1.0
+  ],
+  [
+   "hujan-reda",
+   51.1,
+   -33,
+   false,
+   0.8,
+   53.4,
+   1.2
+  ],
+  [
+   "tetes",
+   53.1,
+   -40,
+   false,
+   1.0,
+   null,
+   0
+  ],
+  [
+   "kota",
+   0.0,
+   -46,
+   true,
+   0,
+   null,
+   0
+  ],
+  [
+   "motor-datang",
+   0.8,
+   -34,
+   false,
+   0.5,
+   null,
+   0
+  ],
+  [
+   "motor-idle",
+   8.3,
+   -42,
+   true,
+   0.6,
+   63.7,
+   1.0
+  ],
+  [
+   "standar",
+   6.9,
+   -30,
+   false,
+   0,
+   null,
+   0
+  ],
+  [
+   "helm-lepas",
+   7.05,
+   -32,
+   false,
+   0,
+   null,
+   0
+  ],
+  [
+   "langkah",
+   17.15,
+   -28,
+   false,
+   0,
+   null,
+   0
+  ],
+  [
+   "duduk-nadia",
+   22.9,
+   -32,
+   false,
+   0,
+   null,
+   0
+  ],
+  [
+   "duduk-raka",
+   24.2,
+   -32,
+   false,
+   0,
+   null,
+   0
+  ],
+  [
+   "berdiri",
+   52.6,
+   -32,
+   false,
+   0,
+   null,
+   0
+  ],
+  [
+   "helm-pasang",
+   63.4,
+   -31,
+   false,
+   0,
+   null,
+   0
+  ],
+  [
+   "motor-pergi",
+   63.8,
+   -30,
+   false,
+   0,
+   69.9,
+   1.2
+  ]
+ ],
+ "gain_dB": {
+  "hujan-deras": 5.2,
+  "hujan-reda": 6.5,
+  "tetes": 5.1,
+  "kota": -4.2,
+  "motor-datang": -0.4,
+  "motor-idle": -12.0,
+  "standar": -0.6,
+  "helm-lepas": 1.2,
+  "langkah": 5.2,
+  "duduk-nadia": -0.5,
+  "duduk-raka": 7.5,
+  "berdiri": -6.3,
+  "helm-pasang": -0.1,
+  "motor-pergi": 5.7,
+  "hujan-mulai": -11.1
+ },
+ "catatan": "v7: sisipan hujan 2,0 @15,2; kalimat Raka 4,6 @27,3 lama; helm 1,5 @52,4 lama; v8: langkah 15,15 -> 17,15 (ikut sisipan hujan +2,0; jatuh saat Raka lari di R4)"
+}

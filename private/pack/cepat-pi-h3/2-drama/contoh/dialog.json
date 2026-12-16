@@ -1,0 +1,66 @@
+{
+ "model_id": "eleven_v4",
+ "language_code": "id",
+ "settings": {
+  "stability": 0.5
+ },
+ "audio_effects": {
+  "environment_id": "street",
+  "distance": 0.2,
+  "send_level": 0.3
+ },
+ "inputs": [
+  {
+   "voice_id": "H7dnu83omjrDrtfihMsb",
+   "text": "[reading from his phone, not looking up yet] Atas nama... Nadia?"
+  },
+  {
+   "voice_id": "jvRLduBU3hNjm6JTgOBn",
+   "text": "[stunned, quiet] Raka?"
+  },
+  {
+   "voice_id": "H7dnu83omjrDrtfihMsb",
+   "text": "[caught off guard, awkward small laugh] Eh... iya. Aku."
+  },
+  {
+   "voice_id": "H7dnu83omjrDrtfihMsb",
+   "text": "[hesitant, glancing at the rain] Mau tembus hujan, apa nunggu reda dulu?"
+  },
+  {
+   "voice_id": "jvRLduBU3hNjm6JTgOBn",
+   "text": "[quiet, not looking at him] Tunggu dulu."
+  },
+  {
+   "voice_id": "jvRLduBU3hNjm6JTgOBn",
+   "text": "[flat, not looking at him] Kamu ngojol sekarang?"
+  },
+  {
+   "voice_id": "H7dnu83omjrDrtfihMsb",
+   "text": "[low, plainly] Sambil nunggu panggilan kerja."
+  },
+  {
+   "voice_id": "jvRLduBU3hNjm6JTgOBn",
+   "text": "[slowly, holding back tears] Aku ninggalin kamu bukan karena kamu nganggur."
+  },
+  {
+   "voice_id": "H7dnu83omjrDrtfihMsb",
+   "text": "[softly] Terus?"
+  },
+  {
+   "voice_id": "jvRLduBU3hNjm6JTgOBn",
+   "text": "[hurt, voice breaking slightly] Karena kamu nggak pernah cerita apa-apa. Aku tahunya dari orang lain."
+  },
+  {
+   "voice_id": "H7dnu83omjrDrtfihMsb",
+   "text": "[small exhale, warm and honest, quiet] Sekarang aku cerita. Aku keterima kerja. Mulai Senin. Ini orderan terakhirku."
+  },
+  {
+   "voice_id": "H7dnu83omjrDrtfihMsb",
+   "text": "[lighter, a little shy] Hujannya udah reda. Jadi, mau tetap aku antar?"
+  },
+  {
+   "voice_id": "jvRLduBU3hNjm6JTgOBn",
+   "text": "[a small smile in her voice] Bintang limanya nanti, kalau udah sampai."
+  }
+ ]
+}

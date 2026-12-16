@@ -1,0 +1,7 @@
+Contoh hasil resep Joget AI (persona rekaan "Mira", November 2026)
+
+acuan-wajah.png                    acuan wajah tokoh (Picture 2)
+still-bilik-melda-putih.png        still tokoh berbaju di latar (Picture 1)
+foto-listing-melda-putih.png       potongan foto listing yang jadi patokan baju
+strip-tara-bersih.jpg              lembar QA klip TARA yang lolos
+banding-mosaik-tahap-naik.jpg      bukti gagal: wajah mosaik dari tahap "naik" (jangan dipakai)
