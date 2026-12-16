@@ -44,5 +44,5 @@ Perakitan di laptop:
   Data peta Natural Earth (resep sejarah)  https://www.naturalearthdata.com   (domain publik, diunduh pembeli sendiri)
   Font contoh: Poppins, Plus Jakarta Sans, Lato, League Gothic, Oswald, Ma Shan Zheng (dracin) (SIL Open Font License), dari Google Fonts.
 
-Gambar, video, dan prompt di folder contoh/ adalah bahan produksi OpikPun AI untuk pemakaian pribadi pembeli sebagai acuan;
+Gambar, video, dan prompt di folder contoh/ adalah bahan produksi Paket Komplit AI untuk pemakaian pribadi pembeli sebagai acuan;
 jangan diunggah ulang.

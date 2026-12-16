@@ -6,7 +6,7 @@
 > mana yang sedang dipakai dan tanyakan apakah ia mau tetap memakai versi ini. Kalau ia memilih versi kualitas: berhenti, minta
 > ia memasukkan berkas .md dari folder itu, dan jangan mencampur skrip dua versi di folder kerja yang sama.
 
-# LIPSYNC AI: paket satu berkas (OpikPun AI, v1.1, November 2026)
+# LIPSYNC AI: paket satu berkas (Paket Komplit AI, v1.1, November 2026)
 
 > **Untuk kamu yang membeli:** buka agen AI-mu di laptop (Claude Code (di terminal atau di aplikasi Claude Desktop Mac/Windows, pilih **Code**, bukan Chat), Codex, Antigravity, atau agen lain yang bisa membaca berkas
 > dan menjalankan perintah terminal), masukkan berkas ini ke jendelanya, lalu ketik:
@@ -28,7 +28,7 @@ mesin pi-H3 2 langkah, audio dikunci T8) → cek → rakit.
 
 **Versi 1.1 mengganti mesin render** ke **pi-H3 2 langkah**: UNET ref2va int8 + adapter pi-H3 + node ComfyUI-piFlow (pi-Flow
 Scheduler 2 langkah), SigmaShift 12/3, euler. Yang tetap: encoder Qwen3-VL 32B int8, VAE video fp16, acuan ukuran "max", kunci audio
-T8 mode lock 0,35, 1,5 MP 16:9. Dengan mesin baru baru SATU shot contoh yang dirender dan diukur (s01, laporan uji sesi pi-H3 OpikPun
+T8 mode lock 0,35, 1,5 MP 16:9. Dengan mesin baru baru SATU shot contoh yang dirender dan diukur (s01, laporan uji sesi pi-H3 Paket Komplit
 AI, 26 Nov 2026): audio keluarannya tetap terkunci ke lagu (korelasi 0,9975 di 0 ms). Shot s02–s08 dan temuan "Kalau gagal" di §7 berasal dari mesin lama. Karena itu
 periksa shot pertama dengan teliti (§6), terutama bingkainya: pi-H3 kadang membingkai lebih dekat.
 
@@ -67,7 +67,7 @@ Ringkasan (bukan nasihat hukum):
 
 **Wajah:** hanya wajah orang yang sudah memberi izin (dirimu, pasanganmu atas persetujuannya). Dilarang wajah/suara orang nyata lain,
 anak di bawah umur, konten seksual, hoaks, atau video AI yang disamarkan sebagai rekaman asli. **Selalu beri label AI** saat posting.
-Wajah di contoh paket ini milik OpikPun dan istrinya, dipakai atas izin mereka.
+Wajah di contoh paket ini milik pembuat paket dan istrinya, dipakai atas izin mereka.
 
 ## 2. Yang dibutuhkan
 
@@ -83,7 +83,7 @@ Agen: periksa satu per satu dan bantu pasang yang belum ada.
 
 **Waktu render (mesin pi-H3 2 langkah, v1.1):** shot contoh s01 (1632×912 = 1,5 MP, 107 frame, 3 acuan, seed 81701) =
 **82,3 detik GPU** di vast RTX 5090 32 GB, dan audio keluarannya berkorelasi 0,9975 dengan lagu di 0 ms (sumber: laporan uji sesi pi-H3
-OpikPun AI, 26 Nov 2026). Mesin lama untuk shot yang sama: 116,3 detik (log Oktober 2026, di pod lain, jadi bukan banding di pod
+Paket Komplit AI, 26 Nov 2026). Mesin lama untuk shot yang sama: 116,3 detik (log Oktober 2026, di pod lain, jadi bukan banding di pod
 yang sama). Shot s02–s08 belum dirender dengan mesin ini, jadi waktu satu video belum diukur. Waktu pasang pod, antre, unggah, dan rakit
 tidak termasuk angka itu.
 
@@ -155,7 +155,7 @@ membuat akun dan kunci API.
 1. Daftar di **https://cloud.vast.ai** (email atau akun Google).
 2. Isi saldo: menu **Billing** → **Add Credit**, minimal $5. Sewa ditolak kalau kreditnya nol (kartu tersambung saja tidak cukup).
 3. Buat kunci API: ikon akun di kanan atas → **Keys** (https://cloud.vast.ai/manage-keys/) → tab **API Keys** → **+ New**
-   → beri nama, mis. `agen-opikpun` → **Create** → salin kuncinya (hanya tampil sekali).
+   → beri nama, mis. `agen-video` → **Create** → salin kuncinya (hanya tampil sekali).
 4. Pemilik menyimpan kunci itu SENDIRI, jangan ditempel ke obrolan. Mac/Linux, di terminal:
    `read -s K && echo "$K" > ~/.vast_api_key && chmod 600 ~/.vast_api_key` (tempel kuncinya, Enter; tidak tampil di layar).
    Windows: buka Notepad, tempel kuncinya saja, simpan sebagai `.vast_api_key` di folder pengguna (`C:\Users\<nama>\`).
@@ -395,7 +395,7 @@ import json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.parse,
 
 API = "https://console.vast.ai/api/v0"
 API1 = "https://console.vast.ai/api/v1"
-LABEL = "opikpun-ai"
+LABEL = "video-recipes-ai"
 GPU, RAM_MB, DISK_GB = "RTX 5090", 40000, 150
 
 
@@ -774,7 +774,7 @@ print("JADI", OUT)
 #!/usr/bin/env python3
 """Kirim SATU shot lipsync ke ComfyUI di pod. Mesin v1.1: pi-H3 2 langkah.
 
-Graf (alat/graf-render.json, dari sesi uji pi-H3 OpikPun AI, 26 Nov 2026):
+Graf (alat/graf-render.json, dari sesi uji pi-H3 Paket Komplit AI, 26 Nov 2026):
   UNET minimax_h3_ref2va_pruned_int8_convrot + adapter pi_h3_2step_adapter (Load LakonLab Adapter), SigmaShift 12/3,
   euler, pi-Flow Scheduler 2 langkah (max_raw_t 0,93, final_step_size_scale 0,6), encoder Qwen3-VL 32B int8, VAE video fp16,
   acuan ukuran "max", lagu jadi <Audio 1> sekaligus DIKUNCI (MiniMaxH3AudioLatentControlT8 mode lock 0,35): trek audio

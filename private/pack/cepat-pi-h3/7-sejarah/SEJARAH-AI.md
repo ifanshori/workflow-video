@@ -6,7 +6,7 @@
 > mana yang sedang dipakai dan tanyakan apakah ia mau tetap memakai versi ini. Kalau ia memilih versi kualitas: berhenti, minta
 > ia memasukkan berkas .md dari folder itu, dan jangan mencampur skrip dua versi di folder kerja yang sama.
 
-# SEJARAH AI: Shorts sejarah dan profil tokoh, paket satu berkas (OpikPun AI · v1.2 · November 2026)
+# SEJARAH AI: Shorts sejarah dan profil tokoh, paket satu berkas (Paket Komplit AI · v1.2 · November 2026)
 
 > **Untuk kamu yang membeli:** buka agen AI-mu di laptop (Claude Code di terminal atau di aplikasi Claude Desktop Mac/Windows,
 > pilih **Code**, bukan Chat; atau Codex, Antigravity, atau agen lain yang bisa membaca berkas dan menjalankan perintah terminal),
@@ -21,7 +21,7 @@ MiniMax H3 per kalimat, kartu fakta, peta animasi, dan subtitle karaoke. Dua jen
 - **(b) Profil tokoh dari berita yang sedang ramai** ("Siapa sebenarnya ...?"): tokoh nyata hanya tampil **dari belakang**
   atau dengan **wajah fiktif**; foto arsip domain publik boleh dipakai di 3 detik pertama, dengan kredit.
 
-Mesinnya diambil dari produksi sungguhan OpikPun AI (November 2026), lalu ditulis ulang supaya jalan di laptop dan akunmu sendiri.
+Mesinnya diambil dari produksi sungguhan Paket Komplit AI (November 2026), lalu ditulis ulang supaya jalan di laptop dan akunmu sendiri.
 Angka dari seri yang sama (alur yang sama; mesin klip video-video ini mesin lama, bukan pi-H3, dan setelan mix-nya sedikit berbeda dari versi paket):
 - Short profil seorang kepala daerah yang sedang ramai: **231 ribu view** di YouTube (19 Nov 2026).
 - Short cerita tokoh dari berita ramai (perkara hukum yang sedang berjalan): **220.828 view** di Facebook (11 Nov 2026).
@@ -586,7 +586,7 @@ import json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.parse,
 
 API = "https://console.vast.ai/api/v0"
 API1 = "https://console.vast.ai/api/v1"
-LABEL = "opikpun-ai"
+LABEL = "video-recipes-ai"
 GPU, RAM_MB, DISK_GB = "RTX 5090", 40000, 150
 
 
@@ -2662,7 +2662,7 @@ if peringatan:
 #!/usr/bin/env python3
 """bangun-film.py film.json -> folder proyek HyperFrames film/ (index.html + compositions/ + assets/) siap dirender.
 
-Short 9:16 (1080x1920) sejarah/profil tokoh, rakitan yang dipakai produksi OpikPun AI (Nov 2026):
+Short 9:16 (1080x1920) sejarah/profil tokoh, rakitan yang dipakai produksi Paket Komplit AI (Nov 2026):
   - klip H3 per kalimat narasi, tiap klip SEKALI, push-in pelan 1,05 -> 1, larut 0,4 dtk antar-klip, grade dokumenter;
     klip yang lebih pendek dari jendelanya diperlambat (ffmpeg minterpolate blend), paling banyak "lambat_maks" kali (1,6);
   - foto arsip (domain publik) di hook 0-3 dtk, dengan latar buram, subtitle disembunyikan selama foto tampil;

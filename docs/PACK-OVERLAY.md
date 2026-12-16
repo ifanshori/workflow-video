@@ -3,7 +3,7 @@
 > **This repo is PRIVATE** and bundles the licensed pack and the private overlay in `private/` (`prepare-pack.sh` uses them automatically).
 > The text below was written for the earlier public version; the license rules still apply: never make this repo public or share `private/`.
 
-**Isi paket lengkap di repo ini** (zip `private/Paket-Komplit-OpikPun-AI-v2.6.4.zip` + versi terbuka/bisa dibaca di `private/pack/`):
+**Isi paket lengkap di repo ini** (zip `private/Paket-Komplit-AI-v2.6.4.zip` + versi terbuka/bisa dibaca di `private/pack/`):
 dua mesin (`cepat-pi-h3` = pi-H3 2 langkah, `kualitas-prism` = PRISM 8 langkah), masing-masing 7 resep, plus `skills/`, `BACA-DULU.txt`, `NOTICE.txt`.
 
 | resep | isi |
@@ -22,8 +22,8 @@ dua mesin (`cepat-pi-h3` = pi-H3 2 langkah, `kualitas-prism` = PRISM 8 langkah),
 - `.pack/cepat-pi-h3/<resep>/` dan `.pack/kualitas-prism/<resep>/` = berkas resep (panduan .md, `contoh/`, PDF) + alat/templat yang tertanam di panduan. Salinan asli paket (tidak di-patch), dipasang sebagai resep/panduan untuk dijalankan manual sesuai panduannya.
 - `.pack/skills/`, `.pack/BACA-DULU.txt`, `.pack/NOTICE.txt`.
 
-This pipeline orchestrates tool scripts that belong to the paid **"Paket Komplit OpikPun AI v2.6.4"** (personal-use license, not redistributable).
-Therefore this public repo contains **none** of: the pack's recipes/guides, ComfyUI graphs, its scripts, its prompt templates, or our patched
+This pipeline orchestrates tool scripts that belong to the paid **"Paket Komplit AI v2.6.4"** (personal-use license, not redistributable).
+In its earlier public version this repo contained **none** of: the pack's recipes/guides, ComfyUI graphs, its scripts, its prompt templates, or our patched
 versions of its scripts. What you need on every new machine:
 
 | need | where it comes from |

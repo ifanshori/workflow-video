@@ -6,7 +6,7 @@
 > sedang dipakai dan tanyakan apakah ia mau tetap memakai versi ini. Kalau ia memilih versi cepat: berhenti, minta ia
 > memasukkan berkas .md dari folder itu, dan jangan mencampur skrip dua versi di folder kerja yang sama.
 
-# KOMIKA AI, versi KUALITAS (mesin PRISM 8 langkah): paket satu berkas (OpikPun AI, v1.3, November 2026)
+# KOMIKA AI, versi KUALITAS (mesin PRISM 8 langkah): paket satu berkas (Paket Komplit AI, v1.3, November 2026)
 
 > **Untuk kamu yang membeli:** buka agen AI-mu di laptop: Claude Code (di terminal atau di aplikasi Claude Desktop Mac/Windows, pilih **Code**, bukan Chat), Codex, Antigravity, atau agen lain yang bisa
 > membaca berkas dan menjalankan perintah terminal. Masukkan berkas ini ke jendelanya, lalu ketik:
@@ -19,13 +19,13 @@
 
 Kamu (agen AI: Claude Code, Codex, Antigravity, atau sejenisnya) sedang membantu pemilik laptop ini membuat video
 stand-up comedy pendek dengan tokoh AI buatan mereka sendiri, memakai resep yang sudah dipakai produksi sungguhan oleh
-OpikPun AI: naskah → tokoh (gambar AI) → suara (ElevenLabs) → plat panggung (gambar AI) → render MiniMax H3 di pod GPU
+Paket Komplit AI: naskah → tokoh (gambar AI) → suara (ElevenLabs) → plat panggung (gambar AI) → render MiniMax H3 di pod GPU
 sewaan → pasca 60 fps → rakit → posting.
 
 **Ini versi KUALITAS.** Isinya sama dengan versi cepat (folder `cepat-pi-h3/`), kecuali mesin render: di sini **PRISM 8
 langkah** (UNET PRISM_DMAD_PDMD_int8 + LoRA realism 0,5 + LoRA MysticXXX 0,8, encoder Molmo2, SigmaShift 12/3, beta 8 langkah,
 euler, 1,5 MP 9:16, 4 acuan, audio dikunci T8), mesin produksi Komika AI v1.2. Yang perlu kamu tahu sebelum mulai:
-- **Kenapa versi ini ada:** di shot 311 frame (±13 dtk) uji sesi pi-H3 OpikPun AI (26 Nov 2026), kamera versi cepat merayap
+- **Kenapa versi ini ada:** di shot 311 frame (±13 dtk) uji sesi pi-H3 Paket Komplit AI (26 Nov 2026), kamera versi cepat merayap
   mendekat dari badan penuh jadi close-up di ±9 dtk; mesin PRISM ini diam di shot yang sama. Semua temuan prompt, suara,
   dan rakit di berkas ini berasal dari produksi dengan mesin ini. Harganya: render lebih lambat.
 - Alat pod (pemilih pod, penjaga pod, image ComfyUI 0.46 + transformers 4.57.1) sama dengan versi cepat; susunan itu sudah
@@ -131,7 +131,7 @@ Pemasangan pertama: ±20–40 menit, unduhan ±55 GB (UNET PRISM 20,3 GB).
 
    $(cat prompt.txt)" < /dev/null
    ```
-   (`-m`: pakai model gambar terbaik yang tersedia di akun Codex pemilik; OpikPun memakai gpt-6.2-sol.
+   (`-m`: pakai model gambar terbaik yang tersedia di akun Codex pemilik; pembuat paket memakai gpt-6.2-sol.
    `< /dev/null` wajib; tanpa itu Codex menunggu masukan dan diam.)
 
    **Jalan B: Nano Banana di aplikasi Gemini** (manual; pemilik yang menempel dan mengunduh):
@@ -217,7 +217,7 @@ membuat akun dan kunci API.
 1. Daftar di **https://cloud.vast.ai** (email atau akun Google).
 2. Isi saldo: menu **Billing** → **Add Credit**, minimal $5. Sewa ditolak kalau kreditnya nol (kartu tersambung saja tidak cukup).
 3. Buat kunci API: ikon akun di kanan atas → **Keys** (https://cloud.vast.ai/manage-keys/) → tab **API Keys** → **+ New**
-   → beri nama, mis. `agen-opikpun` → **Create** → salin kuncinya (hanya tampil sekali).
+   → beri nama, mis. `agen-video` → **Create** → salin kuncinya (hanya tampil sekali).
 4. Pemilik menyimpan kunci itu SENDIRI, jangan ditempel ke obrolan. Mac/Linux, di terminal:
    `read -s K && echo "$K" > ~/.vast_api_key && chmod 600 ~/.vast_api_key` (tempel kuncinya, Enter; tidak tampil di layar).
    Windows: buka Notepad, tempel kuncinya saja, simpan sebagai `.vast_api_key` di folder pengguna (`C:\Users\<nama>\`).
@@ -571,7 +571,7 @@ import json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.parse,
 
 API = "https://console.vast.ai/api/v0"
 API1 = "https://console.vast.ai/api/v1"
-LABEL = "opikpun-ai"
+LABEL = "video-recipes-ai"
 GPU, RAM_MB, DISK_GB = "RTX 5090", 40000, 150
 
 

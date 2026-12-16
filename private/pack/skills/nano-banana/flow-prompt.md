@@ -1,4 +1,4 @@
-# flow-prompt.md: prompt siap tempel untuk Google Flow (gambar resep OpikPun AI)
+# flow-prompt.md: prompt siap tempel untuk Google Flow (gambar resep Paket Komplit AI)
 
 BACA SEMUA SAMPAI SELESAI sebelum memakai.
 

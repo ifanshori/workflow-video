@@ -1,6 +1,6 @@
 #!/bin/bash
 # prepare-pack.sh: build the private working copy .pack/ (git-ignored) from the paid recipe pack (bundled in private/ in this private repo).
-#   export PACK_DIR=/path/to/Paket-Komplit-OpikPun-AI-v2.6.4      # unzipped folder (or the .zip)
+#   export PACK_DIR=/path/to/Paket-Komplit-AI-v2.6.4      # unzipped folder (or the .zip)
 #   export PACK_OVERLAY=/path/to/affiliate-private-overlay.tgz     # optional: private patches/templates/library images (see docs/PACK-OVERLAY.md)
 #   bash scripts/prepare-pack.sh
 # Also installs ALL recipes of BOTH engines (cepat-pi-h3, kualitas-prism) into .pack/<engine>/<recipe>/ plus .pack/skills/,
@@ -10,7 +10,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."; ROOT=$(pwd)
 say() { echo "[prepare-pack] $*"; }
 die() { echo "[prepare-pack] ERROR: $*" >&2; exit 1; }
-[ -z "${PACK_DIR:-}" ] && [ -e private/Paket-Komplit-OpikPun-AI-v2.6.4.zip ] && PACK_DIR=private/Paket-Komplit-OpikPun-AI-v2.6.4.zip
+[ -z "${PACK_DIR:-}" ] && [ -e private/Paket-Komplit-AI-v2.6.4.zip ] && PACK_DIR=private/Paket-Komplit-AI-v2.6.4.zip
 [ -z "${PACK_OVERLAY:-}" ] && [ -e private/affiliate-private-overlay.tgz ] && PACK_OVERLAY=private/affiliate-private-overlay.tgz
 [ -n "${PACK_DIR:-}" ] || die "PACK_DIR is not set. The paid recipe pack is not in this repo: export PACK_DIR=<your unzipped pack folder or .zip> (docs/SETUP-AGENT.md step 5)."
 [ -e "$PACK_DIR" ] || die "PACK_DIR=$PACK_DIR does not exist."

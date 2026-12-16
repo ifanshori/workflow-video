@@ -6,7 +6,7 @@
 > sedang dipakai dan tanyakan apakah ia mau tetap memakai versi ini. Kalau ia memilih versi cepat: berhenti, minta ia
 > memasukkan berkas .md dari folder itu, dan jangan mencampur skrip dua versi di folder kerja yang sama.
 
-# SEJARAH AI, versi KUALITAS (mesin PRISM 8 langkah): Shorts sejarah dan profil tokoh, paket satu berkas (OpikPun AI · v1.2 · November 2026)
+# SEJARAH AI, versi KUALITAS (mesin PRISM 8 langkah): Shorts sejarah dan profil tokoh, paket satu berkas (Paket Komplit AI · v1.2 · November 2026)
 
 > **Untuk kamu yang membeli:** buka agen AI-mu di laptop (Claude Code di terminal atau di aplikasi Claude Desktop Mac/Windows,
 > pilih **Code**, bukan Chat; atau Codex, Antigravity, atau agen lain yang bisa membaca berkas dan menjalankan perintah terminal),
@@ -21,7 +21,7 @@ MiniMax H3 per kalimat, kartu fakta, peta animasi, dan subtitle karaoke. Dua jen
 - **(b) Profil tokoh dari berita yang sedang ramai** ("Siapa sebenarnya ...?"): tokoh nyata hanya tampil **dari belakang**
   atau dengan **wajah fiktif**; foto arsip domain publik boleh dipakai di 3 detik pertama, dengan kredit.
 
-Mesinnya diambil dari produksi sungguhan OpikPun AI (November 2026), lalu ditulis ulang supaya jalan di laptop dan akunmu sendiri.
+Mesinnya diambil dari produksi sungguhan Paket Komplit AI (November 2026), lalu ditulis ulang supaya jalan di laptop dan akunmu sendiri.
 Angka dari seri yang sama (alur yang sama; mesin klip video-video ini bukan pi-H3, dan setelan mix-nya sedikit berbeda dari versi paket):
 - Short profil seorang kepala daerah yang sedang ramai: **231 ribu view** di YouTube (19 Nov 2026).
 - Short cerita tokoh dari berita ramai (perkara hukum yang sedang berjalan): **220.828 view** di Facebook (11 Nov 2026).
@@ -146,7 +146,7 @@ Agen: periksa satu per satu (`python3 --version`, `ffmpeg -version`, `node -v`, 
 
 **Biaya dan waktu satu Short** (yang terukur dari produksi, sisanya ditulis apa adanya):
 - **GPU render klip (mesin PRISM 8 langkah):** **79-85 dtk** per klip 8 dtk (0,9 MP, 192 frame) di RTX 5090 32 GB, terukur di
-  produksi OpikPun AI (Nov 2026). Klip uji s04 (seed 9404) di vast RTX 5090 32 GB: 94,5 dtk (versi cepat pi-H3: 37,0 dtk), uji
+  produksi Paket Komplit AI (Nov 2026). Klip uji s04 (seed 9404) di vast RTX 5090 32 GB: 94,5 dtk (versi cepat pi-H3: 37,0 dtk), uji
   kami 26 Nov 2026. Satu Short ±14-16 klip ≈ **±19-23 menit GPU murni**, ditambah klip yang diulang dan pemasangan pod pertama.
   Cek bingkai tetap wajib (§10).
 - **Render HyperFrames:** video 96 dtk = 1 mnt 54 dtk di PC produksi dengan GPU kelas GTX 1660; video 122 dtk = 3 mnt 44 dtk di PC
@@ -570,7 +570,7 @@ import json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.parse,
 
 API = "https://console.vast.ai/api/v0"
 API1 = "https://console.vast.ai/api/v1"
-LABEL = "opikpun-ai"
+LABEL = "video-recipes-ai"
 GPU, RAM_MB, DISK_GB = "RTX 5090", 40000, 150
 
 
@@ -1071,7 +1071,7 @@ case "$N" in *PERINGATAN*) GAGAL=1;; esac
 #!/usr/bin/env python3
 """kirim.py - render SATU klip MiniMax H3 (reference-to-video, 8 dtk, 9:16) ke ComfyUI di pod GPU, lalu unduh hasilnya.
 
-Resep klip Shorts sejarah/profil VERSI KUALITAS (mesin PRISM 8 langkah, terukur di produksi OpikPun AI, Nov 2026):
+Resep klip Shorts sejarah/profil VERSI KUALITAS (mesin PRISM 8 langkah, terukur di produksi Paket Komplit AI, Nov 2026):
   UNET PRISM_DMAD_PDMD_int8 TANPA LoRA, encoder Molmo2, SigmaShift 12/3, comfy kitchen attention + BlockSparseAttention
   (vsa 10%, mulai 0,2), jadwal beta57 8 langkah (RES4LYF), euler, 0,9 MP (736x1280), 192 frame = 8 dtk, acuan ukuran "match".
   Terukur 79-85 dtk GPU per klip di RTX 5090 32 GB (produksi); klip s04 94,5 dtk di vast RTX 5090 (uji 26 Nov 2026; versi
@@ -2628,7 +2628,7 @@ if peringatan:
 #!/usr/bin/env python3
 """bangun-film.py film.json -> folder proyek HyperFrames film/ (index.html + compositions/ + assets/) siap dirender.
 
-Short 9:16 (1080x1920) sejarah/profil tokoh, rakitan yang dipakai produksi OpikPun AI (Nov 2026):
+Short 9:16 (1080x1920) sejarah/profil tokoh, rakitan yang dipakai produksi Paket Komplit AI (Nov 2026):
   - klip H3 per kalimat narasi, tiap klip SEKALI, push-in pelan 1,05 -> 1, larut 0,4 dtk antar-klip, grade dokumenter;
     klip yang lebih pendek dari jendelanya diperlambat (ffmpeg minterpolate blend), paling banyak "lambat_maks" kali (1,6);
   - foto arsip (domain publik) di hook 0-3 dtk, dengan latar buram, subtitle disembunyikan selama foto tampil;

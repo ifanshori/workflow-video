@@ -1,11 +1,11 @@
 ---
 name: nano-banana
-description: Bikin atau sunting gambar dengan Nano Banana (gambar Gemini) memakai langganan Google AI milik pemilik, utamanya lewat Google Flow di browser (gambar gratis, tidak memotong kredit; prompt siap tempel di flow-prompt.md), atau lewat aplikasi Gemini di browser, atau Antigravity CLI `agy` tanpa browser. Set gambar yang harus nyambung (frame awal–akhir, satu tokoh, satu tempat) dibuat di SATU percakapan. Pakai saat resep paket OpikPun AI butuh gambar dan pemilik memilih Nano Banana, atau saat diminta "bikin gambar pake nano banana / gemini".
+description: Bikin atau sunting gambar dengan Nano Banana (gambar Gemini) memakai langganan Google AI milik pemilik, utamanya lewat Google Flow di browser (gambar gratis, tidak memotong kredit; prompt siap tempel di flow-prompt.md), atau lewat aplikasi Gemini di browser, atau Antigravity CLI `agy` tanpa browser. Set gambar yang harus nyambung (frame awal–akhir, satu tokoh, satu tempat) dibuat di SATU percakapan. Pakai saat resep Paket Komplit AI butuh gambar dan pemilik memilih Nano Banana, atau saat diminta "bikin gambar pake nano banana / gemini".
 ---
 
 # nano-banana: gambar Gemini (langganan Google AI)
 
-Dipakai resep Paket Komplit OpikPun AI untuk plat lokasi, keyframe adegan, dan suntingan foto.
+Dipakai resep Paket Komplit AI untuk plat lokasi, keyframe adegan, dan suntingan foto.
 Hasilnya cenderung lebih alami seperti foto HP; Codex (`gambar-codex`) lebih patuh pada perintah yang dilebih-lebihkan
 dan lebih mirip wajah acuan di lembar karakter. Pilih salah satu per proyek.
 

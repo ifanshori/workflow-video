@@ -36,9 +36,9 @@ def check_pack(strict=True):
         if not f.exists(): bad.append(f"missing  {f.relative_to(ROOT)}")
         elif needle and needle not in f.read_text(errors="ignore"): bad.append(f"not patched (no '{needle}')  {f.relative_to(ROOT)}")
     if bad:
-        msg = ("RECIPE PACK NOT READY (the paid 'Paket Komplit OpikPun AI v2.6.4' is not distributed with this repo):\n  " + "\n  ".join(bad[:8])
+        msg = ("RECIPE PACK NOT READY (the paid 'Paket Komplit AI v2.6.4' bundled in private/ of this repo):\n  " + "\n  ".join(bad[:8])
                + (f"\n  ... +{len(bad)-8} more" if len(bad) > 8 else "")
-               + "\n  -> export PACK_DIR=<folder with 6-ugc/ and 4-joget/>; bash scripts/prepare-pack.sh   (see docs/SETUP-AGENT.md, docs/PACK-OVERLAY.md)")
+               + "\n  -> bash scripts/prepare-pack.sh   (uses private/ automatically)   (see docs/SETUP-AGENT.md, docs/PACK-OVERLAY.md)")
         if strict: sys.exit(msg)
         print("WARNING: " + msg, file=sys.stderr)
 SLOT = os.environ.get("POD_SLOT", ""); HOST = os.environ.get("POD_HOST", "pod")

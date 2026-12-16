@@ -84,7 +84,7 @@ Started 2026-12-15 19:45 WIB. Each step is resumable; status markers: [x] done, 
 
 ## Steering 20:17 — mass production (done 20:40)
 - [x] (a) bin/batch.sh <manifest> --pods N: prep once on the box, then N shard processes (POD_SLOT=k): own pod (label
-      opikpun-ai-k), ssh alias pod<k>, tunnel port 8188+k, watchdog (state/jaga-k.pid), state-k.json, log batch-k.log,
+      video-recipes-ai-k), ssh alias pod<k>, tunnel port 8188+k, watchdog (state/jaga-k.pid), state-k.json, log batch-k.log,
       cost cap = cost_cap_usd / N. Deterministic longest-job-first sharding; re-run the same command to resume.
       --tahap teardown with --pods N deletes every shard's pod. vast.py / jaga.sh / jaga-pod.py / tunel.sh take POD_SLOT/POD_HOST
       (no slot = old behaviour). 

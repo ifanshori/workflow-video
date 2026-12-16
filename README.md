@@ -4,7 +4,7 @@ Agent-friendly pipeline that mass-produces vertical 9:16 affiliate/product video
 UGC "talking review" videos (lip-synced, ElevenLabs voice) and silent trend-dance product clips. Built to run **headless on a fresh
 Linux box** driven by a coding/ops agent, renting RTX 5090 pods on vast.ai only for as long as needed.
 
-> **Important:** this repo is **PRIVATE**. It bundles the **paid, personal-use-only pack** ("Paket Komplit OpikPun AI v2.6.4") and our private
+> **Important:** this repo is **PRIVATE**. It bundles the **paid, personal-use-only pack** ("Paket Komplit AI v2.6.4") and our private
 > overlay in `private/` (zip + browsable copy in `private/pack/`) so setup on another machine is end-to-end. Never make this repo public,
 > fork it publicly, or share `private/`. See [NOTICE](NOTICE), [private/README.md](private/README.md) and [docs/PACK-OVERLAY.md](docs/PACK-OVERLAY.md).
 
@@ -41,7 +41,7 @@ Not included in the numbers: ElevenLabs characters, failed hosts, human review. 
 ## Requirements
 - Linux box with Python 3.10+, ffmpeg (libass), ssh, aria2, git (`bash scripts/bootstrap.sh` installs them on Debian/Ubuntu)
 - vast.ai account with credit + API key (`VAST_API_KEY`), ElevenLabs API key (`ELEVENLABS_API_KEY`), both as **env secrets**
-- The OpikPun pack + private overlay (already in `private/`; `PACK_DIR`/`PACK_OVERLAY` only to use another copy), see docs
+- The recipe pack + private overlay (already in `private/`; `PACK_DIR`/`PACK_OVERLAY` only to use another copy), see docs
 - Your own product photo and a character/location library ([docs/LIBRARY.md](docs/LIBRARY.md))
 
 ## Quickstart
@@ -57,9 +57,9 @@ bin/batch.sh batch/example.yaml --pods 1 --tahap teardown   # emergency: delete 
 ~~~
 Full step-by-step guide (Bahasa Indonesia, with a prompt you can paste to another agent): [docs/SETUP-AGENT.md](docs/SETUP-AGENT.md).
 
-## Isi paket OpikPun (lengkap)
+## Isi paket resep video (lengkap)
 
-**Isi paket lengkap di repo ini** (zip `private/Paket-Komplit-OpikPun-AI-v2.6.4.zip` + versi terbuka/bisa dibaca di `private/pack/`):
+**Isi paket lengkap di repo ini** (zip `private/Paket-Komplit-AI-v2.6.4.zip` + versi terbuka/bisa dibaca di `private/pack/`):
 dua mesin (`cepat-pi-h3` = pi-H3 2 langkah, `kualitas-prism` = PRISM 8 langkah), masing-masing 7 resep, plus `skills/`, `BACA-DULU.txt`, `NOTICE.txt`.
 
 | resep | isi |
@@ -86,7 +86,7 @@ dua mesin (`cepat-pi-h3` = pi-H3 2 langkah, `kualitas-prism` = PRISM 8 langkah),
 Secrets only via env vars (never printed or written; `.gitignore` blocks `.env`, keys, state, media). Paid steps are explicit: renting pods (vast.ai) and TTS/STT (ElevenLabs). The watchdog and `cost_cap_usd` limit spend, but always check `vast.py daftar` is empty after a session.
 
 ## Bahasa Indonesia (singkat)
-Pipeline untuk membuat video affiliate vertikal (UGC review + joget produk) secara massal dengan GPU RTX 5090 sewaan vast.ai dan suara ElevenLabs, dijalankan oleh agent. Satu perintah `bin/batch.sh` mengurus sewa GPU, render, QA otomatis, rakit video (NVENC), lalu menghapus GPU. Tidak ada label/watermark AI di dalam video: tambahkan label AI di caption/pengaturan platform sendiri. **Repo ini PRIVAT** dan sudah berisi paket resep OpikPun berbayar lengkap (lisensi pribadi) di `private/`. Jangan pernah jadikan public. Panduan lengkap: [docs/SETUP-AGENT.md](docs/SETUP-AGENT.md). Angka biaya/kecepatan adalah perkiraan.
+Pipeline untuk membuat video affiliate vertikal (UGC review + joget produk) secara massal dengan GPU RTX 5090 sewaan vast.ai dan suara ElevenLabs, dijalankan oleh agent. Satu perintah `bin/batch.sh` mengurus sewa GPU, render, QA otomatis, rakit video (NVENC), lalu menghapus GPU. Tidak ada label/watermark AI di dalam video: tambahkan label AI di caption/pengaturan platform sendiri. **Repo ini PRIVAT** dan sudah berisi paket resep video berbayar lengkap (lisensi pribadi) di `private/`. Jangan pernah jadikan public. Panduan lengkap: [docs/SETUP-AGENT.md](docs/SETUP-AGENT.md). Angka biaya/kecepatan adalah perkiraan.
 
 ## License
 MIT for our code ([LICENSE](LICENSE)); the pack, model weights and third-party services are not covered ([NOTICE](NOTICE)).

@@ -6,7 +6,7 @@
 > mana yang sedang dipakai dan tanyakan apakah ia mau tetap memakai versi ini. Kalau ia memilih versi kualitas: berhenti, minta
 > ia memasukkan berkas .md dari folder itu, dan jangan mencampur skrip dua versi di folder kerja yang sama.
 
-# DRAMA AI: paket satu berkas (OpikPun AI, v1.1, November 2026)
+# DRAMA AI: paket satu berkas (Paket Komplit AI, v1.1, November 2026)
 
 > **Untuk kamu yang membeli:** buka agen AI-mu di laptop (Claude Code di terminal atau di aplikasi Claude Desktop Mac/Windows,
 > pilih **Code**, bukan Chat; atau Codex, Antigravity, atau agen lain yang bisa membaca berkas dan menjalankan perintah
@@ -22,7 +22,7 @@ Contoh hasil resep ini: drama 71 detik **"Orderan Terakhir"** (dua mantan bertem
 ## 0. UNTUK AGEN AI: baca bagian ini dulu
 
 Kamu sedang membantu pemilik laptop ini membuat **drama pendek berdialog dua tokoh** (FTV/micro-drama vertikal) dengan
-tokoh AI buatan mereka sendiri, memakai resep yang sudah dipakai produksi sungguhan oleh OpikPun AI:
+tokoh AI buatan mereka sendiri, memakai resep yang sudah dipakai produksi sungguhan oleh Paket Komplit AI:
 cerita → naskah per kalimat → suara (ElevenLabs, satu take) → tokoh → **still patokan posisi** → render MiniMax H3
 **multishot** di pod GPU (mesin **pi-H3 2 langkah**) → cek bibir → FaceRefine shot jauh → pasca 60 fps → rakit → musik →
 finishing → subtitle.
@@ -98,7 +98,7 @@ ke `~/.local/share/lipsync/model/`. Agen: periksa satu per satu dan bantu pasang
 **Angka render H3 (mesin pi-H3 2 langkah, v1.1):** klip R4 "Orderan Terakhir" (576×1024, 158 frame, audio dikunci, seed dan
 bahan sama): **29,0 detik GPU** di vast.ai RTX 5090 32 GB; graf lama 8 langkah di pod yang sama 71,0 detik. FaceRefine shot
 jauh c02m (576×1024, 7,3 dtk, seed 3301): **28,8 detik GPU** di RTX 5090 32 GB (graf lama tidak bisa diukur ulang di pod itu).
-Sumber: uji sesi pi-H3 OpikPun AI, 26 Nov 2026. Klip lain dan satu episode penuh belum dirender di pi-H3.
+Sumber: uji sesi pi-H3 Paket Komplit AI, 26 Nov 2026. Klip lain dan satu episode penuh belum dirender di pi-H3.
 
 **Perkiraan GPU satu episode 60–70 detik dengan graf lama** (terukur di "Orderan Terakhir", sebelum v1.1): render ±10 shot ×
 80–100 dtk (±15 menit), FaceRefine ±100 dtk per shot jauh, pasca ±20–40 menit → di bawah 1 jam GPU, plus pemasangan pod pertama
@@ -560,7 +560,7 @@ lap "node resep yang terbaca: ${N:-?} dari 12 (port internal 18188; kalau '?', c
 #!/usr/bin/env python3
 """kirim.py: render SATU klip MiniMax H3 (reference-to-video, suara dikunci) ke ComfyUI di pod GPU.
 
-Resep Drama AI v1.1 (OpikPun AI, drama "Orderan Terakhir", Nov 2026). Mesin: pi-H3 2 langkah.
+Resep Drama AI v1.1 (Paket Komplit AI, drama "Orderan Terakhir", Nov 2026). Mesin: pi-H3 2 langkah.
   UNET minimax_h3_ref2va_pruned_int8_convrot (Comfy-Org) + realism 0,5 (TANPA MysticXXX: dengan MysticXXX bibir diam di
   separuh dialog, terukur di graf lama) + adapter pi_h3_2step_adapter (Load LakonLab Adapter), encoder Molmo2,
   SigmaShift 12/3, pi-Flow Scheduler 2 langkah (max_raw_t 0,93, final_step_size_scale 0,6), euler, 9:16, audio dikunci (T8 lock).
@@ -2576,7 +2576,7 @@ import json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.parse,
 
 API = "https://console.vast.ai/api/v0"
 API1 = "https://console.vast.ai/api/v1"
-LABEL = "opikpun-ai"
+LABEL = "video-recipes-ai"
 GPU, RAM_MB, DISK_GB = "RTX 5090", 40000, 150
 
 

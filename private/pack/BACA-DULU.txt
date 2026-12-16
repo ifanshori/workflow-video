@@ -1,6 +1,6 @@
 BACA SEMUA SAMPAI SELESAI (berkas ini dan berkas resep .md-nya) sebelum melakukan apa pun.
 
-PAKET KOMPLIT, OPIKPUN AI (v2.6.4, November 2026)
+PAKET KOMPLIT AI (v2.6.4, November 2026)
 
 Resep video AI dengan MiniMax H3, masing-masing satu berkas untuk agen AI-mu. Tiap resep ada dalam DUA versi:
 

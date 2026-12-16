@@ -6,7 +6,7 @@
 > sedang dipakai dan tanyakan apakah ia mau tetap memakai versi ini. Kalau ia memilih versi cepat: berhenti, minta ia
 > memasukkan berkas .md dari folder itu, dan jangan mencampur skrip dua versi di folder kerja yang sama.
 
-# JOGET AI, versi KUALITAS (mesin PRISM 8 langkah): paket satu berkas (OpikPun AI, v1.1, November 2026)
+# JOGET AI, versi KUALITAS (mesin PRISM 8 langkah): paket satu berkas (Paket Komplit AI, v1.1, November 2026)
 
 > **Untuk kamu yang membeli:** buka agen AI-mu di laptop (Claude Code di terminal atau di aplikasi Claude Desktop Mac/Windows,
 > pilih **Code**, bukan Chat; atau Codex, Antigravity, atau agen lain yang bisa membaca berkas dan menjalankan perintah
@@ -24,7 +24,7 @@ TikTok asli**: baju setia ke foto listing, gerak menyalin video kreator, latar b
 ## 0. UNTUK AGEN AI: baca bagian ini dulu
 
 Kamu sedang membantu pemilik laptop ini membuat **video joget try-on** dengan tokoh AI rekaan mereka, memakai resep yang
-dipakai produksi sungguhan oleh OpikPun AI (persona "Mira", produk kemeja/blus, November 2026):
+dipakai produksi sungguhan oleh Paket Komplit AI (persona "Mira", produk kemeja/blus, November 2026):
 foto listing → tokoh (sekali) → acuan baju per warna → **still tokoh berbaju di latar** → video tren dipotong jadi
 **penuntun** → **MiniMax H3 + LoRA TARA (motion transfer), satu job utuh** di pod GPU → QA → RIFE 60 fps → DLSS 2x →
 rakit (teks, kartu listing, lagu) → posting berlabel AI.
@@ -109,7 +109,7 @@ pasang yang belum ada.
 
 **Angka render H3 (mesin PRISM 8 langkah, versi kualitas):** TARA satu warna (Melda putih, 345 frame 576×1024, seed, penuntun,
 dan acuan sama): **972,4 detik GPU** (±16 menit) di vast.ai RTX 5090 32 GB; versi cepat pi-H3 di pod yang sama 242,7 detik.
-Sumber: uji sesi pi-H3 OpikPun AI, 26 Nov 2026.
+Sumber: uji sesi pi-H3 Paket Komplit AI, 26 Nov 2026.
 
 **Angka lain** (terukur dengan mesin ini di RTX 5090, RAM kontainer 39 GB):
 - pasang pod pertama kali: ±20–40 menit (unduh ±29 GB; DLSS +10 menit);
@@ -202,7 +202,7 @@ membuat akun dan kunci API.
 1. Daftar di **https://cloud.vast.ai** (email atau akun Google).
 2. Isi saldo: menu **Billing** → **Add Credit**, minimal $5. Sewa ditolak kalau kreditnya nol (kartu tersambung saja tidak cukup).
 3. Buat kunci API: ikon akun di kanan atas → **Keys** (https://cloud.vast.ai/manage-keys/) → tab **API Keys** → **+ New**
-   → beri nama, mis. `agen-opikpun` → **Create** → salin kuncinya (hanya tampil sekali).
+   → beri nama, mis. `agen-video` → **Create** → salin kuncinya (hanya tampil sekali).
 4. Pemilik menyimpan kunci itu SENDIRI, jangan ditempel ke obrolan. Mac/Linux, di terminal:
    `read -s K && echo "$K" > ~/.vast_api_key && chmod 600 ~/.vast_api_key` (tempel kuncinya, Enter; tidak tampil di layar).
    Windows: buka Notepad, tempel kuncinya saja, simpan sebagai `.vast_api_key` di folder pengguna (`C:\Users\<nama>\`).
@@ -550,7 +550,7 @@ import json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.parse,
 
 API = "https://console.vast.ai/api/v0"
 API1 = "https://console.vast.ai/api/v1"
-LABEL = "opikpun-ai"
+LABEL = "video-recipes-ai"
 GPU, RAM_MB, DISK_GB = "RTX 5090", 40000, 150
 
 
@@ -929,7 +929,7 @@ print("JADI", OUT)
 #!/usr/bin/env python3
 """kirim-tara.py: render SATU klip joget try-on: gerak dari video penuntun dipindah ke tokohmu (MiniMax H3 + LoRA TARA).
 
-Resep Joget AI v1.1 VERSI KUALITAS (OpikPun AI, Nov 2026). Mesin: PRISM 8 langkah, terbukti di RTX 5090:
+Resep Joget AI v1.1 VERSI KUALITAS (Paket Komplit AI, Nov 2026). Mesin: PRISM 8 langkah, terbukti di RTX 5090:
   UNET PRISM_DMAD_PDMD_int8 (turbo sudah di dalam; TANPA LoRA DMD/turbo) -> LoRA motion_transfer_tara_v1.0 1.0
   -> pytorch attention -> SigmaShift 12/3 -> BFSMiniMaxH3NativeTemporal (2.0 / 0.2 / 0.25 / 6.0, flash partitions, struktur 1.0)
   -> CFGGuider cfg 1 + simple 8 langkah, euler -> decode tiled -> simpan LOSSLESS (crf 0) dengan audio penuntun.

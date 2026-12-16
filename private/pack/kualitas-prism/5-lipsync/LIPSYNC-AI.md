@@ -6,7 +6,7 @@
 > sedang dipakai dan tanyakan apakah ia mau tetap memakai versi ini. Kalau ia memilih versi cepat: berhenti, minta ia
 > memasukkan berkas .md dari folder itu, dan jangan mencampur skrip dua versi di folder kerja yang sama.
 
-# LIPSYNC AI, versi KUALITAS (mesin lama H3 Ultra): paket satu berkas (OpikPun AI, v1.1, November 2026)
+# LIPSYNC AI, versi KUALITAS (mesin lama H3 Ultra): paket satu berkas (Paket Komplit AI, v1.1, November 2026)
 
 > **Untuk kamu yang membeli:** buka agen AI-mu di laptop (Claude Code (di terminal atau di aplikasi Claude Desktop Mac/Windows, pilih **Code**, bukan Chat), Codex, Antigravity, atau agen lain yang bisa membaca berkas
 > dan menjalankan perintah terminal), masukkan berkas ini ke jendelanya, lalu ketik:
@@ -69,7 +69,7 @@ Ringkasan (bukan nasihat hukum):
 
 **Wajah:** hanya wajah orang yang sudah memberi izin (dirimu, pasanganmu atas persetujuannya). Dilarang wajah/suara orang nyata lain,
 anak di bawah umur, konten seksual, hoaks, atau video AI yang disamarkan sebagai rekaman asli. **Selalu beri label AI** saat posting.
-Wajah di contoh paket ini milik OpikPun dan istrinya, dipakai atas izin mereka.
+Wajah di contoh paket ini milik pembuat paket dan istrinya, dipakai atas izin mereka.
 
 ## 2. Yang dibutuhkan
 
@@ -156,7 +156,7 @@ membuat akun dan kunci API.
 1. Daftar di **https://cloud.vast.ai** (email atau akun Google).
 2. Isi saldo: menu **Billing** → **Add Credit**, minimal $5. Sewa ditolak kalau kreditnya nol (kartu tersambung saja tidak cukup).
 3. Buat kunci API: ikon akun di kanan atas → **Keys** (https://cloud.vast.ai/manage-keys/) → tab **API Keys** → **+ New**
-   → beri nama, mis. `agen-opikpun` → **Create** → salin kuncinya (hanya tampil sekali).
+   → beri nama, mis. `agen-video` → **Create** → salin kuncinya (hanya tampil sekali).
 4. Pemilik menyimpan kunci itu SENDIRI, jangan ditempel ke obrolan. Mac/Linux, di terminal:
    `read -s K && echo "$K" > ~/.vast_api_key && chmod 600 ~/.vast_api_key` (tempel kuncinya, Enter; tidak tampil di layar).
    Windows: buka Notepad, tempel kuncinya saja, simpan sebagai `.vast_api_key` di folder pengguna (`C:\Users\<nama>\`).
@@ -397,7 +397,7 @@ import json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.parse,
 
 API = "https://console.vast.ai/api/v0"
 API1 = "https://console.vast.ai/api/v1"
-LABEL = "opikpun-ai"
+LABEL = "video-recipes-ai"
 GPU, RAM_MB, DISK_GB = "RTX 5090", 40000, 150
 
 

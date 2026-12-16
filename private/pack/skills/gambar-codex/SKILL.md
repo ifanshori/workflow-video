@@ -1,11 +1,11 @@
 ---
 name: gambar-codex
-description: Bikin gambar (lembar tokoh, plat lokasi, keyframe, still patokan) lewat Codex CLI dengan model gambar yang dikunci, satu perintah untuk satu gambar atau satu set yang saling nyambung, dengan pemeriksaan bahwa modelnya benar dan tiap gambar memang dibuat sesi itu. Pakai saat resep paket OpikPun AI butuh gambar dan pemilik memilih Codex, atau saat diminta "bikin gambar pake codex".
+description: Bikin gambar (lembar tokoh, plat lokasi, keyframe, still patokan) lewat Codex CLI dengan model gambar yang dikunci, satu perintah untuk satu gambar atau satu set yang saling nyambung, dengan pemeriksaan bahwa modelnya benar dan tiap gambar memang dibuat sesi itu. Pakai saat resep Paket Komplit AI butuh gambar dan pemilik memilih Codex, atau saat diminta "bikin gambar pake codex".
 ---
 
 # gambar-codex: gambar lewat Codex CLI
 
-Dipakai resep Paket Komplit OpikPun AI untuk lembar tokoh, plat lokasi, keyframe, dan still patokan.
+Dipakai resep Paket Komplit AI untuk lembar tokoh, plat lokasi, keyframe, dan still patokan.
 Butuh: Codex CLI yang sudah login (langganan ChatGPT yang memuat Codex). Tidak ada biaya per gambar di luar langganan itu.
 
 ```bash

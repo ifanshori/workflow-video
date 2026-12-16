@@ -1,14 +1,14 @@
 # Panduan setup di agent lain / Linux box baru (Bahasa Indonesia)
 
 Tujuan: dari box kosong sampai pipeline siap jalan dalam ~10-15 menit (tanpa biaya sampai langkah 9).
-Repo ini **PRIVAT** dan sudah berisi paket OpikPun + private overlay di folder `private/`, jadi setup bisa end-to-end.
+Repo ini **PRIVAT** dan sudah berisi paket resep video + private overlay di folder `private/`, jadi setup bisa end-to-end.
 Repo **tidak** berisi kunci API maupun foto produk. **Jangan pernah** ubah repo ini jadi public atau fork ke publik (lisensi paket = pemakaian pribadi).
 
 ## Yang perlu disiapkan dulu
 1. Akun vast.ai dengan saldo (mulai ~US$10) + **API key**.
 2. Akun ElevenLabs + **API key**.
 3. **GitHub token** (classic, scope `repo`, read cukup) sebagai env secret `GITHUB_TOKEN`, karena repo privat.
-4. (Sudah ada di repo: paket OpikPun + overlay di `private/`.)
+4. (Sudah ada di repo: paket resep video + overlay di `private/`.)
 5. Foto produk bersih (produk saja, latar polos) untuk produk yang mau dipromosikan.
 
 ## Langkah-langkah
@@ -33,7 +33,7 @@ Nama variabel: `VAST_API_KEY` dan `ELEVENLABS_API_KEY` (lihat `.env.example` han
 ~~~
 **5. Pasang paket pribadimu (PACK_DIR) + overlay**
 ~~~bash
-# otomatis pakai private/Paket-Komplit-OpikPun-AI-v2.6.4.zip + private/affiliate-private-overlay.tgz
+# otomatis pakai private/Paket-Komplit-AI-v2.6.4.zip + private/affiliate-private-overlay.tgz
 # (PACK_DIR / PACK_OVERLAY hanya perlu di-set kalau mau pakai salinan lain)
 bash scripts/prepare-pack.sh
 python3 .pack/ugc/alat/vast.py kunci-ssh

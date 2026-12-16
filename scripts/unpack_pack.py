@@ -33,7 +33,7 @@ def find_engine(src):
     hits = [p for p in [src, *src.rglob("*")] if p.is_dir() and (p / "6-ugc").is_dir() and (p / "4-joget").is_dir()]
     pref = [p for p in hits if p.name == "cepat-pi-h3"]
     if pref or hits: return (pref or hits)[0]
-    sys.exit(f"PACK_DIR {src}: no engine folder (cepat-pi-h3) containing 6-ugc/ and 4-joget/ found. Point PACK_DIR at the unzipped 'Paket-Komplit-OpikPun-AI-v2.6.4' folder (or its .zip).")
+    sys.exit(f"PACK_DIR {src}: no engine folder (cepat-pi-h3) containing 6-ugc/ and 4-joget/ found. Point PACK_DIR at the unzipped 'Paket-Komplit-AI-v2.6.4' folder (or its .zip).")
 
 def find_root(src):
     """Pack root = folder that holds the engine folders (or the pack itself given as an engine folder's parent)."""

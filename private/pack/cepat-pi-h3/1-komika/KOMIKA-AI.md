@@ -6,7 +6,7 @@
 > mana yang sedang dipakai dan tanyakan apakah ia mau tetap memakai versi ini. Kalau ia memilih versi kualitas: berhenti, minta
 > ia memasukkan berkas .md dari folder itu, dan jangan mencampur skrip dua versi di folder kerja yang sama.
 
-# KOMIKA AI: paket satu berkas (OpikPun AI, v1.3, November 2026)
+# KOMIKA AI: paket satu berkas (Paket Komplit AI, v1.3, November 2026)
 
 > **Untuk kamu yang membeli:** buka agen AI-mu di laptop: Claude Code (di terminal atau di aplikasi Claude Desktop Mac/Windows, pilih **Code**, bukan Chat), Codex, Antigravity, atau agen lain yang bisa
 > membaca berkas dan menjalankan perintah terminal. Masukkan berkas ini ke jendelanya, lalu ketik:
@@ -19,14 +19,14 @@
 
 Kamu (agen AI: Claude Code, Codex, Antigravity, atau sejenisnya) sedang membantu pemilik laptop ini membuat video
 stand-up comedy pendek dengan tokoh AI buatan mereka sendiri, memakai resep yang sudah dipakai produksi sungguhan oleh
-OpikPun AI: naskah → tokoh (gambar AI) → suara (ElevenLabs) → plat panggung (gambar AI) → render MiniMax H3 di pod GPU
+Paket Komplit AI: naskah → tokoh (gambar AI) → suara (ElevenLabs) → plat panggung (gambar AI) → render MiniMax H3 di pod GPU
 sewaan → pasca 60 fps → rakit → posting.
 
 **Versi 1.3 mengganti mesin render** ke **pi-H3 2 langkah**: UNET ref2va int8 + adapter pi-H3 + node ComfyUI-piFlow
 (pi-Flow Scheduler 2 langkah). Susunan lain tetap: LoRA realism 0,5, LoRA MysticXXX 0,8, encoder Molmo2, SigmaShift 12/3,
 euler, 1,5 MP 9:16, 4 acuan, audio dikunci T8. Yang perlu kamu tahu sebelum mulai:
 - Dengan mesin baru baru SATU shot komika yang dirender dan diukur (311 frame, ±13 dtk, 1,5 MP, laporan uji sesi pi-H3
-  OpikPun AI, 26 Nov 2026). Temuan lain di berkas ini (prompt, suara, rakit) berasal dari produksi dengan mesin lama.
+  Paket Komplit AI, 26 Nov 2026). Temuan lain di berkas ini (prompt, suara, rakit) berasal dari produksi dengan mesin lama.
 - **Masalah yang diketahui, obatnya belum terbukti:** di shot 311 frame itu kamera pi-H3 **merayap mendekat**, dari badan
   penuh jadi close-up di ±9 dtk. Mesin lama diam di shot yang sama. Langkah penanganannya ada di §8 dan §10, semuanya
   berlabel "belum diuji". Periksa bingkai awal, tengah, dan akhir di setiap klip.
@@ -114,7 +114,7 @@ hanya kalau jalur gambar Codex dipilih), bantu pasang yang belum ada. Laptop bia
 (lebih lega 64 GB), disk minimal 150 GB, unggah minimal 2 MB/dtk.
 
 **Waktu render (mesin pi-H3 2 langkah, v1.3):** satu shot 311 frame (±13 dtk) di 1,5 MP = **166 detik GPU**. Sumber: laporan
-uji sesi pi-H3 OpikPun AI, 26 Nov 2026, di pod GPU produksi OpikPun AI. Baru satu shot yang diukur; shot lain, pod lain,
+uji sesi pi-H3 Paket Komplit AI, 26 Nov 2026, di pod GPU produksi Paket Komplit AI. Baru satu shot yang diukur; shot lain, pod lain,
 dan waktu pasca (§9) belum diukur dengan mesin ini. Waktu pasang pod, antre, unggah, dan pasca tidak termasuk angka itu.
 Pemasangan pertama: ±20–40 menit dan unduhan ±55 GB, dua angka itu dihitung waktu resep masih memakai UNET lama (v1.2);
 belum diukur ulang sesudah ganti ke UNET ref2va (21,0 GB) dan adapter pi-H3 (0,5 GB).
@@ -133,7 +133,7 @@ belum diukur ulang sesudah ganti ke UNET ref2va (21,0 GB) dan adapter pi-H3 (0,5
 
    $(cat prompt.txt)" < /dev/null
    ```
-   (`-m`: pakai model gambar terbaik yang tersedia di akun Codex pemilik; OpikPun memakai gpt-6.2-sol.
+   (`-m`: pakai model gambar terbaik yang tersedia di akun Codex pemilik; pembuat paket memakai gpt-6.2-sol.
    `< /dev/null` wajib; tanpa itu Codex menunggu masukan dan diam.)
 
    **Jalan B: Nano Banana di aplikasi Gemini** (manual; pemilik yang menempel dan mengunduh):
@@ -221,7 +221,7 @@ membuat akun dan kunci API.
 1. Daftar di **https://cloud.vast.ai** (email atau akun Google).
 2. Isi saldo: menu **Billing** → **Add Credit**, minimal $5. Sewa ditolak kalau kreditnya nol (kartu tersambung saja tidak cukup).
 3. Buat kunci API: ikon akun di kanan atas → **Keys** (https://cloud.vast.ai/manage-keys/) → tab **API Keys** → **+ New**
-   → beri nama, mis. `agen-opikpun` → **Create** → salin kuncinya (hanya tampil sekali).
+   → beri nama, mis. `agen-video` → **Create** → salin kuncinya (hanya tampil sekali).
 4. Pemilik menyimpan kunci itu SENDIRI, jangan ditempel ke obrolan. Mac/Linux, di terminal:
    `read -s K && echo "$K" > ~/.vast_api_key && chmod 600 ~/.vast_api_key` (tempel kuncinya, Enter; tidak tampil di layar).
    Windows: buka Notepad, tempel kuncinya saja, simpan sebagai `.vast_api_key` di folder pengguna (`C:\Users\<nama>\`).
@@ -599,7 +599,7 @@ import json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.parse,
 
 API = "https://console.vast.ai/api/v0"
 API1 = "https://console.vast.ai/api/v1"
-LABEL = "opikpun-ai"
+LABEL = "video-recipes-ai"
 GPU, RAM_MB, DISK_GB = "RTX 5090", 40000, 150
 
 

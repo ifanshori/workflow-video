@@ -1,6 +1,6 @@
 # private/ — JANGAN dipublikasikan
 
-Folder ini berisi paket berbayar "Paket Komplit OpikPun AI v2.6.4" (lisensi pemakaian pribadi) dan
+Folder ini berisi paket berbayar "Paket Komplit AI v2.6.4" (lisensi pemakaian pribadi) dan
 `affiliate-private-overlay.tgz` (patch/template/aset turunan paket). Repo ini HARUS tetap PRIVATE.
 Jangan fork ke publik, jangan ubah visibility repo jadi public, jangan bagikan isi folder ini.
 
@@ -8,7 +8,7 @@ Jangan fork ke publik, jangan ubah visibility repo jadi public, jangan bagikan i
 
 `pack/` = isi zip yang sama, sudah dibuka, supaya bisa dibaca langsung di GitHub (semua mesin, semua resep, skills).
 
-**Isi paket lengkap di repo ini** (zip `private/Paket-Komplit-OpikPun-AI-v2.6.4.zip` + versi terbuka/bisa dibaca di `private/pack/`):
+**Isi paket lengkap di repo ini** (zip `private/Paket-Komplit-AI-v2.6.4.zip` + versi terbuka/bisa dibaca di `private/pack/`):
 dua mesin (`cepat-pi-h3` = pi-H3 2 langkah, `kualitas-prism` = PRISM 8 langkah), masing-masing 7 resep, plus `skills/`, `BACA-DULU.txt`, `NOTICE.txt`.
 
 | resep | isi |

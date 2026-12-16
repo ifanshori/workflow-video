@@ -1,6 +1,6 @@
 ---
 name: cek-video-agy
-description: Menilai klip video AI hasil render (H3 atau model lain) sudah layak dipakai atau belum, lewat Gemini di Antigravity CLI `agy` memakai langganan Google AI milik pemilik. Dua kali tonton per klip: kecepatan asli dengan suara (omongan dan lip-sync, alur cerita, shot dan kamera, kesan AI slop) dan diperlambat 4x tanpa suara (anatomi tangan/badan/wajah, latar yang meleleh, gerak melayang), lalu satu daftar temuan berdetik dengan vonis LOLOS / PERLU DIPERBAIKI. Pakai sesudah tiap render di resep paket OpikPun AI, sebelum pasca dan rakit, atau saat diminta "cek video", "nilai klip", "udah ok belum", "ada slop gak", "/cek-video-agy".
+description: Menilai klip video AI hasil render (H3 atau model lain) sudah layak dipakai atau belum, lewat Gemini di Antigravity CLI `agy` memakai langganan Google AI milik pemilik. Dua kali tonton per klip: kecepatan asli dengan suara (omongan dan lip-sync, alur cerita, shot dan kamera, kesan AI slop) dan diperlambat 4x tanpa suara (anatomi tangan/badan/wajah, latar yang meleleh, gerak melayang), lalu satu daftar temuan berdetik dengan vonis LOLOS / PERLU DIPERBAIKI. Pakai sesudah tiap render di resep Paket Komplit AI, sebelum pasca dan rakit, atau saat diminta "cek video", "nilai klip", "udah ok belum", "ada slop gak", "/cek-video-agy".
 ---
 
 # cek-video-agy: nilai klip video AI lewat Gemini (agy)
@@ -89,7 +89,7 @@ Gemini sering salah menghitung detik potongan (cut). Kalau detik potongan pentin
 
 ## 6. Yang sudah terukur
 
-Uji OpikPun AI, 27 Nov 2026, `agy` 1.5.18, model `gemini-4-argon-high`, dua klip komika 13 dtk dengan prompt dan suara yang
+Uji Paket Komplit AI, 27 Nov 2026, `agy` 1.5.18, model `gemini-4-argon-high`, dua klip komika 13 dtk dengan prompt dan suara yang
 sama: satu klip yang kameranya diketahui merayap mendekat (kaki terpotong mulai ±detik 2), satu klip yang kameranya diam.
 - Klip yang merayap: vonis PERLU DIPERBAIKI, temuan berat "kamera zoom-in, sepatu hilang dari frame mulai 0:02.0". Benar.
 - Klip yang diam: soal kamera hanya temuan ringan ("bergeser halus"), tonton A menyatakan layak. Benar.
@@ -100,5 +100,5 @@ sama: satu klip yang kameranya diketahui merayap mendekat (kaki terpotong mulai 
   §3 langkah 1 wajib.
 - Waktu: ±3–3,5 menit per tonton, ±7,5 menit per klip 13 dtk (dua tonton).
 
-Aturan §4 (satu video per panggilan, tanpa skor angka, beri konteks efek yang disengaja) berasal dari pengalaman OpikPun AI
+Aturan §4 (satu video per panggilan, tanpa skor angka, beri konteks efek yang disengaja) berasal dari pengalaman Paket Komplit AI
 memakai Gemini untuk menilai video sebelumnya (Sep 2026); belum diukur ulang di `agy`.

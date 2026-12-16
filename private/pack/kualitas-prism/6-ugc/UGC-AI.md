@@ -6,7 +6,7 @@
 > sedang dipakai dan tanyakan apakah ia mau tetap memakai versi ini. Kalau ia memilih versi cepat: berhenti, minta ia
 > memasukkan berkas .md dari folder itu, dan jangan mencampur skrip dua versi di folder kerja yang sama.
 
-# UGC AI, versi KUALITAS (mesin PRISM 8 langkah): paket satu berkas (OpikPun AI, v1.3, November 2026)
+# UGC AI, versi KUALITAS (mesin PRISM 8 langkah): paket satu berkas (Paket Komplit AI, v1.3, November 2026)
 
 > **Untuk kamu yang membeli:** buka agen AI-mu di laptop (Claude Code di terminal atau di aplikasi Claude Desktop Mac/Windows,
 > pilih **Code**, bukan Chat; atau Codex, Antigravity, atau agen lain yang bisa membaca berkas dan menjalankan perintah
@@ -24,7 +24,7 @@ HP seolah disandarkan di meja, subtitle, tag kecil, jam di layar, dan suasana ru
 ## 0. UNTUK AGEN AI: baca bagian ini dulu
 
 Kamu membantu pemilik laptop ini membuat **video review UGC** dengan tokoh AI rekaan mereka, memakai resep yang dipakai
-produksi sungguhan oleh OpikPun AI (tokoh "Nadia", produk tumbler es kopi, November 2026):
+produksi sungguhan oleh Paket Komplit AI (tokoh "Nadia", produk tumbler es kopi, November 2026):
 produk + naskah 4 kalimat → kit gambar (wajah, badan, produk, 4 plat lokasi) → suara ElevenLabs satu take (dicek kata
 demi kata) + efek suara → trek kunci per shot (tepat 158 frame) → **MiniMax H3 reference-to-video dengan audio dikunci**,
 mesin **PRISM 8 langkah**, di pod GPU → cek bibir (saat bicara DAN di jeda) → RIFE 60 fps hanya untuk shot yang lolos → rakit
@@ -107,9 +107,9 @@ harus menampilkan dua baris), OpenSSH, curl. Agen: periksa satu per satu dan ban
 
 **Angka render H3 (mesin PRISM 8 langkah, versi kualitas):**
 - Satu shot (158 frame, 608×1056 dari `--mp 0.6`, 4 acuan, audio dikunci): **±61–62 detik GPU**, empat shot ±4 menit. Diukur di
-  pod 32 GB milik OpikPun AI (produksi 25 Nov 2026).
+  pod 32 GB milik Paket Komplit AI (produksi 25 Nov 2026).
 - Shot u2 uji kipas (seed 2612) di vast.ai RTX 5090 32 GB: 69,7 detik. Versi cepat pi-H3 di pod yang sama: 30,3 detik.
-  Sumber: uji sesi pi-H3 OpikPun AI, 26 Nov 2026.
+  Sumber: uji sesi pi-H3 Paket Komplit AI, 26 Nov 2026.
 
 **Angka lain yang terukur di produksi (25 Nov 2026):**
 - RIFE 60 fps satu klip: ±1 menit (5–37 detik per potongan) ketika pod tidak sedang antre.
@@ -280,7 +280,7 @@ akun dan kunci API.
 1. Daftar di **https://cloud.vast.ai** (email atau akun Google).
 2. Isi saldo: menu **Billing** → **Add Credit**, minimal $5. Sewa ditolak kalau kreditnya nol (kartu tersambung saja tidak cukup).
 3. Buat kunci API: ikon akun di kanan atas → **Keys** (https://cloud.vast.ai/manage-keys/) → tab **API Keys** → **+ New**
-   → beri nama, mis. `agen-opikpun` → **Create** → salin kuncinya (hanya tampil sekali).
+   → beri nama, mis. `agen-video` → **Create** → salin kuncinya (hanya tampil sekali).
 4. Pemilik menyimpan kunci itu SENDIRI, jangan ditempel ke obrolan. Mac/Linux:
    `read -s K && echo "$K" > ~/.vast_api_key && chmod 600 ~/.vast_api_key`.
    Windows: Notepad, tempel kuncinya saja, simpan sebagai `.vast_api_key` di folder pengguna (`C:\Users\<nama>\`).
@@ -429,7 +429,7 @@ mengikuti panjang ini. Kalau nanti satu shot diganti, pasca ulang shot itu saja.
      volume, `"ulang"`), mis. dengung kipas yang menyala sambil tokoh bicara. H3 tidak mendengar efek ini saat render, jadi bunyi
      yang harus pas dengan gerak tangan (klik, kocok) tetap masuk trek kunci (§6.5);
    - subtitle/tag/jam, lalu versi kirim `<nama>-kirim.mp4` (±17–18 MB untuk 26 dtk).
-   *Catatan jujur:* video contoh OpikPun AI memakai satu LUT warna internal yang tidak ikut dijual. Warna di resep ini adalah
+   *Catatan jujur:* video contoh Paket Komplit AI memakai satu LUT warna internal yang tidak ikut dijual. Warna di resep ini adalah
    warna versi pertama produksi (tanpa LUT), jadi tampilannya sedikit berbeda dari contoh.
 4. Alat mencetak angka cek: 1080,1920,60/1; ±26,2 dtk; loudness ±-16 LUFS; **jeda nyaris senyap 0; bagian beku di klip
    masuk 0**. Cek hening mengukur keras suara per 0,1 dtk: jeda di bawah -55 dB selama 0,3 dtk atau lebih dilaporkan dengan
@@ -689,7 +689,7 @@ import json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.parse,
 
 API = "https://console.vast.ai/api/v0"
 API1 = "https://console.vast.ai/api/v1"
-LABEL = "opikpun-ai"
+LABEL = "video-recipes-ai"
 GPU, RAM_MB, DISK_GB = "RTX 5090", 40000, 150
 
 
@@ -1002,7 +1002,7 @@ while True:
 VERSI KUALITAS, mesin PRISM 8 langkah (graf UGC v1.2):
   UNET PRISM_DMAD_PDMD_int8 (tanpa LoRA turbo) + realism 0,5 (TANPA MysticXXX: dengan MysticXXX bibir diam di
   separuh dialog, terukur), encoder Molmo2, SigmaShift 12/3, beta 8 langkah, euler, 9:16, audio dikunci (T8 lock).
-  Ukuran UGC: --mp 0.6 (608x1056), 158 frame per shot. Terukur: ±61–62 dtk GPU per shot (pod 32 GB OpikPun AI, 25 Nov 2026);
+  Ukuran UGC: --mp 0.6 (608x1056), 158 frame per shot. Terukur: ±61–62 dtk GPU per shot (pod 32 GB Paket Komplit AI, 25 Nov 2026);
   shot u2 69,7 dtk di vast RTX 5090 (uji sesi pi-H3, 26 Nov 2026; versi cepat pi-H3: 30,3 dtk).
 
 Pakai (UGC):

@@ -9,8 +9,8 @@ bad()  { echo "  FAIL  $*"; FAIL=$((FAIL+1)); }
 warn() { echo "  WARN  $*"; WARN=$((WARN+1)); }
 if [ -x .venv/bin/python ]; then PY=.venv/bin/python; else PY=python3; fi
 
-echo "[recipe pack]  (paid pack, NOT in this repo: see docs/PACK-OVERLAY.md)"
-if [ -n "$PACK_DIR" ] && [ -e "$PACK_DIR" ]; then ok "PACK_DIR is set and exists"; elif [ -e private/Paket-Komplit-OpikPun-AI-v2.6.4.zip ]; then ok "pack found in private/ (used by prepare-pack.sh)"; else warn "PACK_DIR not set or not found (only needed to (re)build .pack/)"; fi
+echo "[recipe pack]  (paid pack, bundled in private/: see docs/PACK-OVERLAY.md)"
+if [ -n "$PACK_DIR" ] && [ -e "$PACK_DIR" ]; then ok "PACK_DIR is set and exists"; elif [ -e private/Paket-Komplit-AI-v2.6.4.zip ]; then ok "pack found in private/ (used by prepare-pack.sh)"; else warn "PACK_DIR not set or not found (only needed to (re)build .pack/)"; fi
 need=(ugc/alat/vast.py ugc/alat/jaga-pod.py ugc/alat/pasang-pod.sh ugc/alat/pasca.py ugc/alat/rakit.py ugc/alat/kirim.py ugc/alat/ambil.py
       ugc/alat/suara.py ugc/alat/potong-kunci.py ugc/alat/jaga.sh ugc/alat/tunel.sh ugc/alat/tahan.sh ugc/templat/teks.ass
       joget/alat/vast.py joget/alat/pasang-pod.sh joget/alat/pasca.py joget/alat/siapkan-penuntun.sh joget/alat/kirim-tara.py)

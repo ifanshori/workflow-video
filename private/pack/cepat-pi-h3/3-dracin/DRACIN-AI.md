@@ -6,7 +6,7 @@
 > mana yang sedang dipakai dan tanyakan apakah ia mau tetap memakai versi ini. Kalau ia memilih versi kualitas: berhenti, minta
 > ia memasukkan berkas .md dari folder itu, dan jangan mencampur skrip dua versi di folder kerja yang sama.
 
-# DRACIN AI: paket satu berkas (OpikPun AI, v1.1, November 2026)
+# DRACIN AI: paket satu berkas (Paket Komplit AI, v1.1, November 2026)
 
 > **Untuk kamu yang membeli:** buka agen AI-mu di laptop (Claude Code di terminal atau di aplikasi Claude Desktop Mac/Windows,
 > pilih **Code**, bukan Chat; atau Codex, Antigravity, atau agen lain yang bisa membaca berkas dan menjalankan perintah
@@ -14,7 +14,7 @@
 > **"Baca berkas ini sampai habis, lalu bantu aku bikin episode dracin AI pertamaku."**
 > Selebihnya agen yang memandu. Kamu cukup menjawab pertanyaannya, memasukkan kunci akunmu sendiri, dan menilai hasilnya.
 
-Contoh hasil resep ini (video) bisa ditonton di Threads/YouTube OpikPun AI:
+Contoh hasil resep ini (video) bisa ditonton di Threads/YouTube Paket Komplit AI:
 - **Ep1 「免费的粥」 (Bubur Gratis)**: 65 detik, 9:16, 60 fps, 19 shot dari 11 render multishot. Komedi satir istana: Kaisar
   membuat program bubur gratis, pejabatnya mengakali, lalu belokan gelap di akhir. Dialog Mandarin + subtitle Indonesia,
   VO narator, kartu nama ZH+ID, musik per babak tanpa celah, stinger ala 短剧, dan finishing ffmpeg.
@@ -29,7 +29,7 @@ Folder `contoh/` berisi bahan aslinya: enam lembar karakter, keyframe jurus send
 
 Kamu membantu pemilik laptop ini membuat **episode dracin pendek** (短剧 vertikal, kostum dinasti Tiongkok, dialog
 Mandarin, subtitle Indonesia) dengan tokoh AI buatan mereka sendiri, memakai resep yang dipakai produksi sungguhan oleh
-OpikPun AI:
+Paket Komplit AI:
 naskah 1 menit → **storyboard + tata posisi** → plat & tokoh → suara (ElevenLabs, satu take) → render MiniMax H3
 **multishot** di pod GPU (mesin **pi-H3 2 langkah**) → cek → pasca 60 fps → musik per babak → rakit (teks ZH+ID, stinger) →
 finishing ffmpeg.
@@ -100,7 +100,7 @@ Agen: periksa satu per satu dan bantu pasang yang belum ada.
 
 **Angka render H3 (mesin pi-H3 2 langkah, v1.1):** satu klip multishot Ep1 (e1g03, dua tokoh, 2 potongan, 928×1664 dari `--mp 1.5`,
 192 frame, 6 acuan, audio dikunci, seed dan bahan sama): **75,2 detik GPU** di vast.ai RTX 5090 32 GB; graf lama 8 langkah di
-pod yang sama 259,2 detik. Sumber: uji sesi pi-H3 OpikPun AI, 26 Nov 2026. Uji kedua di produksi dracin (26 Nov 2026, 1248×1248,
+pod yang sama 259,2 detik. Sumber: uji sesi pi-H3 Paket Komplit AI, 26 Nov 2026. Uji kedua di produksi dracin (26 Nov 2026, 1248×1248,
 192 frame, prompt/acuan/seed sama): **81 detik** pi-H3 lawan 247 detik graf lama. Satu episode penuh belum dirender di pi-H3.
 
 **Perkiraan GPU satu episode 60–65 detik dengan graf lama** (Ep1, sebelum v1.1): 11 render multishot × ±4–7 menit + render ulang
@@ -184,7 +184,7 @@ membuat akun dan kunci API.
 1. Daftar di **https://cloud.vast.ai** (email atau akun Google).
 2. Isi saldo: menu **Billing** → **Add Credit**, minimal $5. Sewa ditolak kalau kreditnya nol (kartu tersambung saja tidak cukup).
 3. Buat kunci API: ikon akun di kanan atas → **Keys** (https://cloud.vast.ai/manage-keys/) → tab **API Keys** → **+ New**
-   → beri nama, mis. `agen-opikpun` → **Create** → salin kuncinya (hanya tampil sekali).
+   → beri nama, mis. `agen-video` → **Create** → salin kuncinya (hanya tampil sekali).
 4. Pemilik menyimpan kunci itu SENDIRI, jangan ditempel ke obrolan. Mac/Linux, di terminal:
    `read -s K && echo "$K" > ~/.vast_api_key && chmod 600 ~/.vast_api_key` (tempel kuncinya, Enter; tidak tampil di layar).
    Windows: buka Notepad, tempel kuncinya saja, simpan sebagai `.vast_api_key` di folder pengguna (`C:\Users\<nama>\`).
@@ -548,7 +548,7 @@ import json, os, pathlib, re, subprocess, sys, time, urllib.error, urllib.parse,
 
 API = "https://console.vast.ai/api/v0"
 API1 = "https://console.vast.ai/api/v1"
-LABEL = "opikpun-ai"
+LABEL = "video-recipes-ai"
 GPU, RAM_MB, DISK_GB = "RTX 5090", 40000, 150
 
 
@@ -927,7 +927,7 @@ print("JADI", OUT)
 #!/usr/bin/env python3
 """kirim.py: render SATU klip MiniMax H3 (reference-to-video, suara dikunci) ke ComfyUI di pod GPU.
 
-Resep Dracin AI v1.1 (OpikPun AI, Ep1 "Bubur Gratis", Nov 2026). Mesin: pi-H3 2 langkah.
+Resep Dracin AI v1.1 (Paket Komplit AI, Ep1 "Bubur Gratis", Nov 2026). Mesin: pi-H3 2 langkah.
   UNET minimax_h3_ref2va_pruned_int8_convrot (Comfy-Org) + realism 0,5 (TANPA MysticXXX: dengan MysticXXX bibir diam di
   separuh dialog, terukur di graf lama) + adapter pi_h3_2step_adapter (Load LakonLab Adapter), encoder Molmo2,
   SigmaShift 12/3, pi-Flow Scheduler 2 langkah (max_raw_t 0,93, final_step_size_scale 0,6), euler, 9:16, audio dikunci (T8 lock).
@@ -1956,7 +1956,7 @@ else:
 
   python3 alat/rakit-dracin.py rakit/rakit.json keluar.mp4
 
-Yang dikerjakan (resep Ep1 「免费的粥」, OpikPun AI, Nov 2026):
+Yang dikerjakan (resep Ep1 「免费的粥」, Paket Komplit AI, Nov 2026):
  1. Titik potong tiap klip multishot DIDETEKSI dari klip mentah 24 fps (beda antarframe), bukan dari jam yang ditulis
     di prompt: hasil H3 meleset ±0,1–0,6 dtk dari tulisan.
  2. Tiap shot dipotong ke berkas sendiri (boleh dipercepat atau dibekukan di akhir), lalu disambung dengan concat
@@ -2139,7 +2139,7 @@ print('JADI', OUT, 'total %.2f dtk' % TOTAL)
 <<<BERKAS alat/finishing-dracin.py>>>
 #!/usr/bin/env python3
 """finishing-dracin.py: finishing "pro" ala trailer/episode dracin, cukup ffmpeg di laptop (tanpa After Effects/Blender/Premiere).
-Dipakai untuk trailer 汤勺侠 dan Ep1 「免费的粥」 (OpikPun AI, Nov 2026). Audio disalin apa adanya.
+Dipakai untuk trailer 汤勺侠 dan Ep1 「免费的粥」 (Paket Komplit AI, Nov 2026). Audio disalin apa adanya.
 
 Lapisan:
   halation  : highlight diambil, diburamkan lebar (di 1/4 resolusi), diwarnai merah-oranye, screen 35%
